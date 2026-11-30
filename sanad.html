@@ -3,28 +3,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b3d36">
+<meta name="theme-color" content="#10234b">
 <meta name="description" content="سَنَد - دليلك الشامل للحياة اليومية والطوارئ">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png">
 <title>سَنَد | SANAD - النسخة المطورة</title>
 <style>
-:root{--bg:#eef3ef;--card:#fcfdfb;--text:#1c2a25;--muted:#66786f;--primary:#0f6b5f;--accent:#b7791f;--line:#d9e4dd;--danger:#d9480f;--shadow:0 5px 22px #1c2a250d}
-.dark{--bg:#0e1a16;--card:#17251f;--text:#e8f1ec;--muted:#9db3a8;--primary:#4fd1b8;--accent:#e6b04f;--line:#2b4036;--danger:#ef6a3a;--shadow:0 5px 22px #0004}
+:root{--bg:#f2f5fb;--card:#fff;--text:#17243d;--muted:#748197;--primary:#173b72;--accent:#0d9488;--line:#e2e9f2;--danger:#dc3545;--shadow:0 5px 22px #17243d0b}
+.dark{--bg:#101827;--card:#1c293d;--text:#edf3ff;--muted:#a9b6ca;--primary:#7ba8ed;--accent:#35c6b4;--line:#34445a;--shadow:0 5px 22px #0003}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;transition:.2s}
 button,input,select,textarea{font:inherit}
 button{cursor:pointer}
-header{background:linear-gradient(130deg,#0b3d36,#13665a);color:white;padding:18px 5% 24px}
+header{background:linear-gradient(130deg,#10234b,#174b78);color:white;padding:18px 5% 24px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.made{font-size:15px;letter-spacing:2px;color:#f0c978;font-weight:900;text-shadow:0 2px 8px #0005}
+.made{font-size:15px;letter-spacing:2px;color:#9ed9e9;font-weight:900;text-shadow:0 2px 8px #0005}
 .logo{font-size:29px;font-weight:900;margin-top:5px}
-.logo small{display:block;font-size:11px;color:#cfe8de;font-weight:normal}
+.logo small{display:block;font-size:11px;color:#c2d9eb;font-weight:normal}
 .top button{background:#ffffff20;color:white;border:1px solid #ffffff40;padding:9px 13px;border-radius:12px}
 .hero{padding:18px 0 0}
 .hero h1{font-size:clamp(22px,4.5vw,32px);margin:0 0 8px}
-.hero p{color:#d8ece3;line-height:1.7;margin:0;font-size:14px}
-.search{width:100%;margin-top:16px;padding:14px;border:0;border-radius:13px;outline:none;background:white;color:#1c2a25;font-size:15px}
+.hero p{color:#d4e4f5;line-height:1.7;margin:0;font-size:14px}
+.search{width:100%;margin-top:16px;padding:14px;border:0;border-radius:13px;outline:none;background:white;color:#17243d;font-size:15px}
 .sos-banner{display:block;background:var(--danger);color:#fff;text-align:center;padding:12px;font-weight:bold;text-decoration:none;font-size:15px;letter-spacing:.5px}
 .container{max-width:1050px;margin:auto;padding:18px 14px 100px}
 .section-title{font-size:19px;margin:22px 0 12px;color:var(--primary)}
@@ -56,7 +56,7 @@ label{font-size:13px;color:var(--muted);font-weight:bold}
 .notice{background:#fff3d9;color:#79551c;padding:13px;border-radius:12px;line-height:1.8;font-size:13px;margin:12px 0;border-right:4px solid #f59e0b}
 .dark .notice{background:#493a20;color:#ffe2a0}
 .result{font-size:17px;font-weight:bold;color:var(--accent);margin:13px 0;line-height:1.8}
-.clock{background:linear-gradient(140deg,#0f6b5f,#1f8f7e);color:white;border:0;text-align:center;margin-bottom:0}
+.clock{background:linear-gradient(140deg,#173b72,#0d9488);color:white;border:0;text-align:center;margin-bottom:0}
 .clock .time{font-size:25px;font-weight:bold;direction:ltr;margin:6px 0}
 .clock .date{font-size:12px;opacity:.9}
 .tabs{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:8px 2px calc(8px + env(safe-area-inset-bottom));z-index:5;box-shadow:0 -2px 10px #0001}
@@ -70,7 +70,7 @@ ol,ul{padding-right:20px;margin:8px 0}
 li{margin:5px 0;line-height:1.7}
 details summary{cursor:pointer;font-weight:bold;font-size:15px;padding:4px 0}
 video{width:100%;border-radius:12px;background:#000;margin-bottom:10px}
-#toast{position:fixed;bottom:85px;left:50%;transform:translateX(-50%);background:#14302be6;color:#fff;padding:10px 18px;border-radius:20px;display:none;z-index:99;font-size:13px;box-shadow:0 4px 12px #0003}
+#toast{position:fixed;bottom:85px;left:50%;transform:translateX(-50%);background:#17243de6;color:#fff;padding:10px 18px;border-radius:20px;display:none;z-index:99;font-size:13px;box-shadow:0 4px 12px #0003}
 .location-map{display:block;width:100%;padding:13px;border-radius:10px;background:var(--bg);color:var(--accent);text-decoration:none;direction:ltr;text-align:center;overflow-wrap:anywhere;margin:12px 0;font-weight:bold;border:1px solid var(--line)}
 
 .tile.is-hidden{display:none!important}
@@ -82,49 +82,46 @@ video{width:100%;border-radius:12px;background:#000;margin-bottom:10px}
 .mini-stat strong{display:block;font-size:20px;color:var(--primary);margin-top:5px}
 .bar-track{height:9px;background:var(--line);border-radius:20px;overflow:hidden;flex:1}
 .bar-fill{height:100%;background:var(--accent);border-radius:20px}
-.profile-card{background:linear-gradient(135deg,#0b3d36,#176b78);color:white;border-radius:18px;padding:20px;max-width:460px;margin:12px auto;text-align:center;box-shadow:0 10px 28px #0b3d3630}
+.profile-card{background:linear-gradient(135deg,#10234b,#176b78);color:white;border-radius:18px;padding:20px;max-width:460px;margin:12px auto;text-align:center;box-shadow:0 10px 28px #10234b30}
 .profile-card .avatar{width:68px;height:68px;border-radius:50%;background:#ffffff22;display:grid;place-items:center;font-size:30px;margin:0 auto 10px}
+.intro-screen{position:fixed;inset:0;z-index:1000;background:linear-gradient(145deg,#10234b,#176b78);color:#fff;display:none;align-items:center;justify-content:center;padding:24px;text-align:center}.intro-screen.show{display:flex}.intro-panel{width:min(100%,560px);background:#ffffff12;border:1px solid #ffffff35;border-radius:24px;padding:28px;box-shadow:0 20px 60px #0003}.intro-mark{font-size:42px;font-weight:900;letter-spacing:2px;color:#a8e2e5}.intro-panel h1{font-size:30px;margin:14px 0}.intro-panel p{line-height:2;color:#e3f2fb}.intro-panel button{margin-top:12px;background:#0d9488;color:white;border:0;border-radius:12px;padding:13px 20px;font-weight:bold;width:100%}.wheel-wrap{max-width:360px;margin:12px auto;text-align:center}.wheel-wrap canvas{width:100%;height:auto;max-width:340px}.call-overlay{position:fixed;inset:0;z-index:900;background:linear-gradient(160deg,#14243b,#080d17);color:#fff;display:none;align-items:center;justify-content:center;text-align:center;padding:24px}.call-overlay.show{display:flex}.call-name{font-size:30px;font-weight:bold;margin:18px 0 8px}.call-actions{display:flex;justify-content:center;gap:42px;margin-top:55px}.call-actions button{border:0;border-radius:50%;width:68px;height:68px;color:#fff;font-size:25px}.call-answer{background:#16a34a}.call-decline{background:#dc3545}.call-state{color:#cbd5e1}.stats-bars{display:grid;gap:10px}.stats-row{display:flex;align-items:center;gap:9px}.stats-row span:first-child{width:120px;font-size:12px}.stats-row strong{font-size:12px;min-width:24px;text-align:left}.stats-row .bar-track{height:12px}
 .qr-result-img{display:block;width:min(100%,560px);height:auto;margin:14px auto;background:#fff;border:0;border-radius:4px;image-rendering:pixelated;box-shadow:0 2px 12px #0002}
-.cv-paper{background:#fff;color:#1c2a25;border:1px solid #d9e0ea;border-radius:12px;padding:22px;min-height:180px;line-height:1.7;overflow-wrap:anywhere}
-.cv-paper h2{margin:0;color:#0f6b5f}.cv-paper h3{color:#1f8f7e;border-bottom:1px solid #dce5ee;padding-bottom:5px}.cv-paper p{white-space:pre-wrap;margin:6px 0}
+.cv-paper{background:#fff;color:#17243d;border:1px solid #d9e0ea;border-radius:12px;padding:22px;min-height:180px;line-height:1.7;overflow-wrap:anywhere}
+.cv-paper h2{margin:0;color:#173b72}.cv-paper h3{color:#0d9488;border-bottom:1px solid #dce5ee;padding-bottom:5px}.cv-paper p{white-space:pre-wrap;margin:6px 0}
 @media print{body{background:#fff!important}.cv-paper{border:0!important;box-shadow:none!important}}
 @media(max-width:420px){.tabs button{font-size:10px}.profile-card{padding:15px}}
-.callscr,.welcome{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;text-align:center;color:#fff}
-.callscr{z-index:200;justify-content:space-between;padding:80px 20px 70px;background:linear-gradient(#22302b,#0b1210)}
-.welcome{z-index:150;justify-content:center;padding:24px;background:linear-gradient(140deg,#0b3d36,#1f8f7e)}
-.callscr.show,.welcome.show{display:flex}
-.avatar{width:110px;height:110px;border-radius:50%;background:#ffffff25;display:flex;align-items:center;justify-content:center;font-size:48px;margin:0 auto 18px}
-.cbtns{display:flex;gap:70px}
-.cbtn{width:72px;height:72px;border-radius:50%;border:0;font-size:30px;color:#fff}
-.cbtn.red{background:#e0323f}.cbtn.green{background:#22b55a;animation:pulse 1s infinite}
-@keyframes pulse{50%{transform:scale(1.12)}}
-.bar{height:12px;background:var(--line);border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}
-.day{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);color:var(--text);font-weight:normal;font-size:14px}
-.day input{width:22px;height:22px;padding:0;margin:0;flex:none}.day.done{opacity:.5;text-decoration:line-through}
-.howto{background:var(--bg);border:1px dashed var(--accent);border-radius:12px;padding:10px 12px;margin:0 0 14px}.howto ol{margin:8px 0 4px}.howto li{font-size:13px;color:var(--text)}
-.group{--g:#0f6b5f;margin:26px 0 6px}
-.g-emg{--g:#d9480f}.g-money{--g:#b7791f}.g-faith{--g:#3d7a4a}.g-tools{--g:#0f6b5f}.g-work{--g:#6d4aa0}
-.dark .g-emg{--g:#e8663a}.dark .g-money{--g:#c98a2b}.dark .g-faith{--g:#58a56a}.dark .g-tools{--g:#2aa196}.dark .g-work{--g:#9b7bd4}
-.ghead{display:flex;align-items:center;gap:12px;margin:0 0 12px;padding:11px 14px;border-radius:14px;background:color-mix(in srgb,var(--g) 13%,var(--card));border-right:6px solid var(--g)}
-.ghead>span{font-size:27px}.ghead h2{margin:0;font-size:18px;color:var(--g)}.ghead small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
-.group .tile{border-top:4px solid var(--g)}.group button.primary{background:var(--g)}
-.rhead{margin:22px 0 10px;color:var(--primary);font-size:16px}
-.clock small{display:block;opacity:.85;font-size:11px;margin-top:3px}
-.tbox{position:relative}.tbox textarea{padding-bottom:42px}.tbox .tools{position:absolute;left:10px;bottom:20px;display:flex;gap:10px;align-items:center;font-size:12px;color:var(--muted)}
-.swap{flex:0 0 50px;margin-bottom:12px;font-size:20px;padding:10px 0}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.chip{padding:8px 14px;border-radius:20px;border:1px solid var(--line);background:var(--bg);color:var(--text)}.chip.on{background:var(--primary);color:#fff;border-color:var(--primary)}
-.ph{display:block;flex:1;text-align:right;padding:11px 4px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--text);width:100%}.item .ph{border:0}
-button:disabled{opacity:.6;cursor:wait}
+
+/* SANAD refreshed visual system */
+:root{--navy:#0b1730;--navy2:#14284d;--teal:#10b6a2;--accent:#10b6a2;--card:#ffffff;--line:#e4ebf4;--shadow:0 12px 34px rgba(13,35,70,.09)}
+body{background:linear-gradient(180deg,#edf3fb 0%,#f7f9fc 42%,#edf3f8 100%);color:#15243d}
+header{background:radial-gradient(circle at 85% 10%,rgba(27,190,171,.22),transparent 32%),linear-gradient(135deg,#0a1732,#142f58 65%,#0d6b70);box-shadow:0 14px 35px rgba(7,22,48,.2)}
+.logo{letter-spacing:.2px}.hero h1{font-weight:900;letter-spacing:-.4px}
+.card{border:1px solid rgba(210,222,237,.9);border-radius:20px;box-shadow:var(--shadow);background:var(--card)}
+.tile{border-radius:19px;transition:transform .18s ease,box-shadow .18s ease;border:1px solid #e3eaf3}
+.tile:active{transform:scale(.985)}.tile .emoji{width:48px;height:48px;display:grid;place-items:center;border-radius:15px;background:linear-gradient(145deg,#e1f8f4,#e8efff);font-size:25px}
+button{border-radius:13px!important;font-weight:800;letter-spacing:.1px}.primary,.success{background:linear-gradient(135deg,#087f83,#12b69f)!important;box-shadow:0 7px 16px rgba(9,143,139,.17)}
+.danger{box-shadow:0 7px 16px rgba(200,55,70,.15)}.section-title{font-weight:900;color:#17345e;margin-top:24px}
+.page>h2{font-weight:900;color:#15345d;border-right:5px solid #10b6a2;padding-right:12px}
+.howto{margin-top:14px;padding:15px 17px;border:1px solid #cfe6e3;border-radius:16px;background:linear-gradient(145deg,#f1fbf9,#f7faff);line-height:1.9}
+.howto summary{font-weight:900;color:#087f83;cursor:pointer}.howto li{margin:7px 0}.offline-label{padding:12px 15px;margin:10px 0;border-radius:13px;background:#e4f8ef;color:#126b4a;font-weight:800}
+.phrase-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin:12px 0}.phrase-button{background:#f1f6fc!important;color:#18385d!important;border:1px solid #dce7f3!important;text-align:right;padding:12px!important}.phrase-button:active{background:#dff5f1!important}
+.result{border-radius:14px}.made{font-weight:900;letter-spacing:.3px;color:#8ff1df}
+body.dark{background:#091321;color:#e7eef8}body.dark .card{background:#111f33;border-color:#263a54}body.dark .tile{background:#111f33;border-color:#263a54}body.dark .tile .emoji{background:#1d3549}body.dark .howto{background:#122c34;border-color:#24515a}body.dark .howto summary{color:#75e1d1}body.dark .offline-label{background:#143a32;color:#a5f0d0}body.dark .phrase-button{background:#1b2e45!important;color:#eaf3ff!important;border-color:#34506d!important}body.dark .page>h2{color:#e7f1ff}
+@media(max-width:600px){.grid{gap:12px}.card{padding:15px}.hero{padding-top:18px}.phrase-list{grid-template-columns:1fr}}
+
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"></script>
 </head>
 <body>
 
+<div id="welcomeScreen" class="intro-screen"><div class="intro-panel"><div class="intro-mark">سَـنَـد</div><div class="made">✦ جدو ازلاتان ✦</div><h1>أهلاً بك في سَنَد</h1><p>المعلومة الصح في الوقت الصح.<br>أدوات يومية تساعدك في مكان واحد.</p><button onclick="showAboutIntro()">ابدأ رحلتك</button></div></div>
+<div id="aboutScreen" class="intro-screen"><div class="intro-panel"><div class="intro-mark">SANAD</div><h1>عن مشروع سَنَد</h1><p>سَنَد مشروع رقمي يجمع أدوات عملية للحياة اليومية، من الطوارئ والحسابات والتنظيم إلى التعلم والإنتاجية.</p><p><b>أهدافنا:</b> تسهيل الوصول للمعلومة، توفير أدوات بسيطة، وتشجيع الاستخدام الآمن للتقنية.</p><p><b>التقنيات:</b> HTML لبناء الصفحات، CSS للتصميم المتجاوب، JavaScript للتفاعل، وميزة التخزين المحلي لحفظ بعض التفضيلات على الجهاز.</p><p><b>الخصوصية:</b> أغلب الأدوات تعمل داخل المتصفح، والكلمات والعبارات الجاهزة في المترجم تعمل دون إنترنت، أما ترجمة الجمل الطويلة وتحديث الأسعار فتحتاج اتصالًا بالإنترنت.</p><p>تصميم وتطوير: <b>جدو ازلاتان</b></p><button onclick="finishIntro()">دخول إلى سَنَد</button></div></div>
+
 <header>
   <div class="top">
     <div>
-      <div class="made">✦ MADE BY GEDO ✦</div>
+      <div class="made">✦ جدو ازلاتان ✦</div>
       <div class="logo">سَـنَـد <small>SANAD | دليلك الشامل للحياة اليومية</small></div>
     </div>
     <div class="row" style="flex:0 0 auto"><button onclick="toggleDark()">🌙 الوضع الليلي</button></div>
@@ -143,94 +140,105 @@ button:disabled{opacity:.6;cursor:wait}
   <!-- الصفحة الرئيسية -->
   <section class="page active" id="home">
     <h2 class="section-title">ماذا تحتاج اليوم؟</h2>
-    <div id="mainTiles">
-<section class="group g-emg"><div class="ghead"><span>🚨</span><div><h2>الطوارئ والسلامة</h2><small>أدوات تنقذك وقت الخطر</small></div></div><div class="grid">
-<div class="card tile" data-search="sos استغاثة خطر موقع طوارئ رسالة">
+    <div class="grid" id="mainTiles">
+      
+      <div class="card tile" data-search="sos استغاثة خطر موقع طوارئ رسالة">
         <div><div class="emoji">🆘</div><b>زر الاستغاثة SOS</b><small>أرسل موقعك الجغرافي لجهات الطوارئ فوراً.</small></div>
         <button class="danger" onclick="showPage('sos')">فتح SOS</button>
       </div>
-<div class="card tile" data-search="مكالمة وهمية اتصال رنين موقف محرج">
-        <div><div class="emoji">📞</div><b>المكالمة الوهمية</b><small>الموبايل يرن كأن حد بيتصل بيك عشان تخرج من أي موقف.</small></div>
-        <button class="danger" onclick="showPage('fakecall')">افتح</button>
-      </div>
-<div class="card tile" data-search="بطاقة طبية فصيلة دم حساسية أدوية أمراض">
+
+      <div class="card tile" data-search="بطاقة طبية فصيلة دم حساسية أدوية أمراض">
         <div><div class="emoji">🩸</div><b>البطاقة الطبية</b><small>فصيلة الدم والحساسية والأدوية قابلة للطباعة.</small></div>
         <button class="primary" onclick="showPage('med')">افتح البطاقة</button>
       </div>
-<div class="card tile" data-search="إسعافات حروق إغماء اختناق تشنجات حريق نزيف">
+
+      <div class="card tile" data-search="إسعافات حروق إغماء اختناق تشنجات حريق نزيف">
         <div><div class="emoji">🩺</div><b>التصرف وقت الخطر</b><small>خطوات تفصيلية للإسعافات الأولية والمواقف الحرجة.</small></div>
         <button class="primary" onclick="showPage('firstaid')">افتح الدليل</button>
       </div>
-<div class="card tile" data-search="طوارئ إسعاف شرطة مطافئ كهرباء غاز نجدة">
+
+      <div class="card tile" data-search="طوارئ إسعاف شرطة مطافئ كهرباء غاز نجدة">
         <div><div class="emoji">🚨</div><b>أرقام الطوارئ</b><small>أرقام الطوارئ والخدمات الأساسية في مصر.</small></div>
         <button class="primary" onclick="showPage('emergency')">افتح الأرقام</button>
       </div>
-<div class="card tile" data-search="شارك موقعي مكاني موقع خرائط جوجل واتساب">
+
+      <div class="card tile" data-search="شارك موقعي مكاني موقع خرائط جوجل واتساب">
         <div><div class="emoji">📍</div><b>شارك موقعي</b><small>حدد مكانك الحالي بدقة وشاركه مع من تختار.</small></div>
         <button class="primary" onclick="showPage('locationShare')">افتح الخريطة</button>
       </div>
-</div></section>
-<section class="group g-money"><div class="ghead"><span>💰</span><div><h2>المال والخدمات</h2><small>حاسبات وأسعار وأكواد</small></div></div><div class="grid">
-<div class="card tile" data-search="كهرباء فاتورة شرائح استهلاك كيلوواط">
-        <div><div class="emoji">⚡</div><b>فاتورة الكهرباء</b><small>تقدير قيمة الفاتورة الشهرية حسب الشرائح.</small></div>
-        <button class="primary" onclick="showPage('elec')">احسب الفاتورة</button>
-      </div>
-<div class="card tile" data-search="عملات ذهب دولار يورو ريال أسعار صرف">
-        <div><div class="emoji">💱</div><b>العملات والذهب</b><small>أسعار صرف مرجعية عالمية وتقدير الذهب (يحتاج إنترنت؛ ليست تسعيرة محلية ملزمة).</small></div>
-        <button class="primary" onclick="showPage('money')">عرض الأسعار</button>
-      </div>
-<div class="card tile" data-search="فودافون اورنج اتصالات وي أكواد رصيد شحن">
-        <div><div class="emoji">📱</div><b>أكواد الشبكات</b><small>جميع أكواد شركات المحمول المصرية بضغطة زر.</small></div>
-        <button class="primary" onclick="showPage('codes')">عرض الأكواد</button>
-      </div>
-</div></section>
-<section class="group g-faith"><div class="ghead"><span>🕌</span><div><h2>العبادات</h2><small>زكاة وورد القرآن</small></div></div><div class="grid">
-<div class="card tile" data-search="زكاة مال ذهب نصاب تجارة">
+
+      <div class="card tile" data-search="زكاة مال ذهب نصاب تجارة">
         <div><div class="emoji">🕋</div><b>حاسبة الزكاة</b><small>حساب زكاة المال والذهب وعروض التجارة.</small></div>
         <button class="primary" onclick="showPage('zakat')">احسب الزكاة</button>
       </div>
-<div class="card tile" data-search="ختمة قرآن جدول ورد صفحات يوم">
-        <div><div class="emoji">📖</div><b>خطة ختمة القرآن</b><small>اختار عدد الأيام والجدول يقولك تقرأ كام صفحة كل يوم.</small></div>
-        <button class="primary" onclick="showPage('quran')">اعمل خطتي</button>
+
+      <div class="card tile" data-search="كهرباء فاتورة شرائح استهلاك كيلوواط">
+        <div><div class="emoji">⚡</div><b>فاتورة الكهرباء</b><small>تقدير قيمة الفاتورة الشهرية حسب الشرائح.</small></div>
+        <button class="primary" onclick="showPage('elec')">احسب الفاتورة</button>
       </div>
-</div></section>
-<section class="group g-tools"><div class="ghead"><span>🧰</span><div><h2>أدوات يومية</h2><small>أدوات سريعة لأي وقت</small></div></div><div class="grid">
-<div class="card tile" data-search="مترجم فوري عربي انجليزي ترجمة جمل نصوص" data-feature="translator">
-        <div><div class="emoji">🌐</div><b>المترجم الفوري</b><small>ترجمة الجمل والنصوص بين العربية والإنجليزية.</small></div>
-        <button class="primary" onclick="showPage('translator')">افتح المترجم</button>
+
+      <div class="card tile" data-search="عملات ذهب دولار يورو ريال أسعار صرف">
+        <div><div class="emoji">💱</div><b>العملات والذهب</b><small>أسعار صرف مرجعية عالمية وتقدير الذهب (يحتاج إنترنت؛ ليست تسعيرة محلية ملزمة).</small></div>
+        <button class="primary" onclick="showPage('money')">عرض الأسعار</button>
       </div>
-<div class="card tile" data-search="QR كيو ار قارئ صانع كاميرا رابط">
+
+      <div class="card tile" data-search="فودافون اورنج اتصالات وي أكواد رصيد شحن">
+        <div><div class="emoji">📱</div><b>أكواد الشبكات</b><small>جميع أكواد شركات المحمول المصرية بضغطة زر.</small></div>
+        <button class="primary" onclick="showPage('codes')">عرض الأكواد</button>
+      </div>
+
+
+      <div class="card tile" data-search="QR كيو ار قارئ صانع كاميرا رابط">
         <div><div class="emoji">🔳</div><b>قارئ وصانع QR</b><small>امسح رموز QR بالكاميرا أو أنشئ رمزك الخاص.</small></div>
         <button class="primary" onclick="showPage('qr')">افتح الأداة</button>
       </div>
-<div class="card tile" data-search="ساعة عالمية توقيت القاهرة دول العالم نزلة سلمان">
-        <div><div class="emoji">🌍</div><b>الساعة العالمية</b><small>الوقت والتاريخ في عواصم العالم.</small></div>
+
+      <div class="card tile" data-search="ساعة عالمية توقيت القاهرة دول العالم نزلة سلمان">
+        <div><div class="emoji">🌍</div><b>الساعة العالمية</b><small>الوقت والتاريخ في عواصم العالم ونزلة سلمان.</small></div>
         <button class="primary" onclick="showPage('world')">افتح الساعة</button>
       </div>
-<div class="card tile" data-search="العمر ميلاد تاريخ فرق عداد مناسبات">
+
+      <div class="card tile" data-search="العمر ميلاد تاريخ فرق عداد مناسبات">
         <div><div class="emoji">📅</div><b>التواريخ والأعمار</b><small>احسب عمرك، الفرق بين تاريخين، وعداد المناسبات.</small></div>
         <button class="primary" onclick="showPage('dates')">افتح القسم</button>
       </div>
-<div class="card tile" data-search="أرقام كلام كتابة تفقيط شيك مبلغ">
-        <div><div class="emoji">🔢</div><b>الأرقام إلى كلام</b><small>حوّل أي رقم لكتابة بالعربي (1500 ← ألف وخمسمائة).</small></div>
-        <button class="primary" onclick="showPage('numwords')">حوّل رقم</button>
+
+      <div class="card tile" data-search="مترجم فوري عربي انجليزي ترجمة جمل نصوص" data-feature="translator">
+        <div><div class="emoji">🌐</div><b>المترجم الفوري</b><small>ترجمة الجمل والنصوص بين العربية والإنجليزية.</small></div>
+        <button class="primary" onclick="showPage('translator')">افتح المترجم</button>
       </div>
-<div class="card tile" data-search="كاشف روابط نصب هكر مشبوه احتيال فحص رابط">
-        <div><div class="emoji">🕵️</div><b>كاشف الروابط المشبوهة</b><small>افحص أي رابط وشوف هل هو آمن ولا نصب.</small></div>
-        <button class="primary" onclick="showPage('scam')">افحص رابط</button>
-      </div>
-</div></section>
-<section class="group g-work"><div class="ghead"><span>💼</span><div><h2>العمل والدراسة</h2><small>سيرتك الذاتية ومقابلاتك</small></div></div><div class="grid">
-<div class="card tile" data-search="سيرة ذاتية cv resume وظيفة تعليم خبرات مهارات">
+      <div class="card tile" data-search="سيرة ذاتية cv resume وظيفة تعليم خبرات مهارات">
         <div><div class="emoji">📄</div><b>منشئ السيرة الذاتية CV</b><small>أنشئ سيرة ذاتية عربية أو إنجليزية وصدّرها PDF.</small></div>
         <button class="primary" onclick="showPage('cv')">أنشئ CV</button>
       </div>
-<div class="card tile" data-search="مقابلة شخصية انترفيو أسئلة تحضير وظيفة cv طلاب جامعة مدرسة منحة مناقشة مشروع">
-        <div><div class="emoji">🎤</div><b>تحضير المقابلة الشخصية</b><small>أسئلة لكل الفئات: وظائف، طلاب، منح، ومناقشة المشروع.</small></div>
-        <button class="primary" onclick="showPage('interview')">ابدأ التدريب</button>
+    </div>
+
+      <div class="card tile" data-search="تحضير مقابلة شخصية انترفيو cv وظيفة أسئلة">
+        <div><div class="emoji">🎤</div><b>تحضير المقابلة الشخصية</b><small>تدرّب على أسئلة المقابلات واحصل على ملاحظات لتحسين إجاباتك.</small></div>
+        <button class="primary" onclick="showPage('cv');document.getElementById('interviewArea').scrollIntoView({behavior:'smooth'})">ابدأ التحضير</button>
       </div>
-</div></section>
-</div>
+      <div class="card tile" data-search="ختم القرآن الكريم جدول قراءة صفحات أيام">
+        <div><div class="emoji">📖</div><b>خطة ختم القرآن</b><small>قسّم صفحات المصحف على عدد الأيام الذي تختاره.</small></div>
+        <button class="primary" onclick="showPage('quran')">أنشئ خطتي</button>
+      </div>
+
+      <div class="card tile" data-search="مكالمة وهمية اتصال مزيف رنين">
+        <div><div class="emoji">📞</div><b>المكالمة الوهمية</b><small>محاكاة اتصال وارد باسم تختاره.</small></div>
+        <button class="primary" onclick="showPage('fakecall')">افتح الميزة</button>
+      </div>
+
+      <div class="card tile" data-search="تحويل الأرقام إلى كلمات كتابة الرقم بالحروف العربية">
+        <div><div class="emoji">🔢</div><b>تحويل الأرقام إلى كلمات</b><small>حوّل الرقم إلى كتابة عربية واضحة.</small></div>
+        <button class="primary" onclick="showPage('numwords')">حوّل رقمًا</button>
+      </div>
+      
+
+    <h2 class="section-title">معلومة اليوم</h2>
+    <div class="card">
+      <div style="font-size:28px">💡</div>
+      <b id="dailyFact">المعرفة تبدأ بسؤال!</b>
+      <p class="muted">افتح التطبيق كل يوم لاكتشاف معلومة جديدة ومفيدة.</p>
+    </div>
   </section>
 
   <!-- 1. زر SOS -->
@@ -306,15 +314,6 @@ button:disabled{opacity:.6;cursor:wait}
     <button class="secondary back" onclick="showPage('home')">← الرئيسية</button>
     <h2>🕋 حاسبة الزكاة</h2>
     <div class="card">
-      <details class="howto" open><summary>📘 طريقة الحساب خطوة بخطوة</summary><ol>
-<li><b>سعر الذهب:</b> اكتب سعر جرام الذهب عيار 24 النهارده في أول خانة، أو اضغط زرار «🌐 جلب السعر (نت)» وهيجيبه لوحده (محتاج إنترنت).</li>
-<li><b>الفلوس:</b> في «النقد والمدخرات البنكية» اكتب كل الفلوس اللي معاك أو في البنك.</li>
-<li><b>الذهب:</b> لو عندك ذهب مدخّر اكتب وزنه بالجرام واختار العيار (عيار 21 هو الأشهر).</li>
-<li><b>التجارة والديون:</b> لو عندك بضاعة للبيع اكتب قيمتها، ولو عليك ديون مستحقة قريب اكتبها في خانة الديون عشان تتخصم.</li>
-<li><b>الحول:</b> علّم على «مرّ حول هجري كامل» لو المال معاك سنة هجرية كاملة (حوالي 354 يوم).</li>
-<li><b>احسب:</b> اضغط زرار «احسب مقدار الزكاة» الأخضر، والنتيجة هتظهر تحته.</li>
-</ol>
-<p class="muted" style="margin:6px 0 0"><b>مثال:</b> سعر الجرام 4500 ومعاك 500,000 جنيه ومر عليها سنة هجرية. النصاب = 85 × 4500 = 382,500، والمبلغ أكبر منه، فالزكاة = 500,000 × 2.5% = <b>12,500 جنيه</b>.</p></details>
       <label>سعر جرام الذهب عيار 24 اليوم (بالجنيه)</label>
       <div class="row">
         <input id="z0" type="number" placeholder="مثال: 4500" style="margin:0">
@@ -328,7 +327,11 @@ button:disabled{opacity:.6;cursor:wait}
       <label style="display:flex;align-items:center;gap:8px"><input id="zHawl" type="checkbox" style="width:auto;margin:0"> مرّ حول هجري كامل على المال</label>
       <button class="success" style="width:100%" onclick="zakat()">احسب مقدار الزكاة</button>
       <div id="zR" class="result"></div>
-      <p class="muted">طريقة الحساب التقديرية: تجمع النقد + قيمة الذهب المدخل حسب العيار + عروض التجارة، ثم تخصم الديون التي أدخلتها، وتقارن الصافي بنصاب 85 جرامًا من الذهب عيار 24. إذا تحقق النصاب والحول، تحسب 2.5%. أحكام زكاة الحلي والديون وتفاصيل الأموال قد تختلف؛ اسأل جهة إفتاء موثوقة عن حالتك.</p>
+      <details class="howto" open><summary>📘 شرح طريقة حساب الزكاة خطوة بخطوة</summary>
+        <ol><li>اكتب سعر جرام الذهب عيار 24 بالجنيه؛ لأن الحاسبة تستخدمه لتقدير النصاب.</li><li>أدخل قيمة النقود والمدخرات البنكية.</li><li>إذا كان لديك ذهب، أدخل وزنه بالجرام واختر العيار. تحسب الحاسبة قيمته هكذا: الوزن × سعر جرام 24 × (العيار ÷ 24).</li><li>أدخل قيمة البضائع المعدّة للتجارة، ثم الديون الحالة التي تريد خصمها وفق حالتك.</li><li>الحاسبة تجمع النقود وقيمة الذهب والتجارة، ثم تخصم الديون المدخلة.</li><li>النصاب التقريبي في هذه الأداة = سعر جرام 24 × 85. ضع علامة اكتمال الحول الهجري إذا مرّ حول كامل.</li><li>إذا تحقق النصاب والحول، تحسب الأداة 2.5% من صافي المال. مثال: إذا كان الصافي 100,000 جنيه فالنتيجة الحسابية 2,500 جنيه.</li></ol>
+        <p class="muted">مثال تعليمي فقط، وليس فتوى. زكاة الحلي والديون والأموال المختلفة لها تفاصيل فقهية؛ راجع دار الإفتاء أو جهة موثوقة لحالتك.</p>
+      </details>
+      <p class="muted">الحاسبة تقديرية وتعمل دون إنترنت إذا أدخلت سعر الذهب يدويًا. زر جلب السعر يحتاج إنترنت وقد لا يطابق سعر السوق المحلي.</p>
     </div>
   </section>
 
@@ -337,13 +340,6 @@ button:disabled{opacity:.6;cursor:wait}
     <button class="secondary back" onclick="showPage('home')">← الرئيسية</button>
     <h2>⚡ حاسبة فاتورة الكهرباء المطورة</h2>
     <div class="card">
-      <details class="howto" open><summary>📘 طريقة الحساب خطوة بخطوة</summary><ol>
-<li><b>الاستهلاك:</b> اكتب «القراءة الحالية» و«القراءة السابقة» من العداد والفرق بينهم هو استهلاكك، أو اكتب الاستهلاك مباشرة (بالكيلوواط/ساعة) في خانة «أو أدخل الاستهلاك مباشرة» لو عارفه من الفاتورة.</li>
-<li><b>الأسعار (اختياري):</b> لو أسعار فاتورتك مختلفة اضغط «⚙️ تعديل أسعار الشرائح» وغيّر السعر قدام كل شريحة.</li>
-<li><b>الرسوم (اختياري):</b> اكتب أي رسوم زيادة (نظافة، مرافق...) في خانة «رسوم/ضرائب إضافية».</li>
-<li><b>احسب:</b> اضغط زرار «احسب الفاتورة بالتفصيل» الأخضر، وهتظهر تحته القيمة الإجمالية وحساب كل شريحة.</li>
-</ol>
-<p class="muted" style="margin:6px 0 0"><b>مثال:</b> استهلاك 250 ك.و.س بالأسعار الافتراضية = 34 + 39 + 95 + 77.5 = <b>245.5 جنيه</b>.</p></details>
       <h3>قراءات العداد</h3>
       <div class="row"><div><label>القراءة الحالية (اختياري)</label><input id="eCurrent" type="number" min="0" placeholder="مثال: 12500"></div><div><label>القراءة السابقة (اختياري)</label><input id="ePrevious" type="number" min="0" placeholder="مثال: 12380"></div></div>
       <label>أو أدخل الاستهلاك مباشرة (كيلوواط/ساعة)</label><input id="e0" type="number" min="0" placeholder="مثال: 250">
@@ -358,7 +354,11 @@ button:disabled{opacity:.6;cursor:wait}
       <button class="success" style="width:100%" onclick="elec()">احسب الفاتورة بالتفصيل</button>
       <div id="eR" class="result"></div>
       <div id="eBreakdown" class="muted"></div>
-      <p class="muted">طريقة الحساب: يوزّع الاستهلاك على الشرائح بالتتابع، ثم تُضاف الرسوم التي تدخلها. هذه طريقة تقديرية وليست فاتورة رسمية؛ قد تختلف المحاسبة الفعلية حسب نوع العداد والتعريفة والضرائب والخدمات.</p>
+      <details class="howto" open><summary>📘 شرح حساب فاتورة الكهرباء بالتفصيل</summary>
+        <ol><li>لو عندك قراءة العداد الحالية والسابقة، أدخلهما معًا؛ الاستهلاك = القراءة الحالية − القراءة السابقة.</li><li>أو اكتب الاستهلاك مباشرة بالكيلوواط/ساعة في خانة الاستهلاك.</li><li>الاستهلاك يتوزع على الشرائح بالتتابع، وليس كل الاستهلاك بسعر آخر شريحة وصل إليها.</li><li>مثال لاستهلاك 250 وحدة بالأسعار الافتراضية: أول 50 × 0.68 = 34 جنيهًا، ثم 50 × 0.78 = 39، ثم 100 × 0.95 = 95، ثم 50 × 1.55 = 77.50؛ المجموع قبل الرسوم = 245.50 جنيه.</li><li>أدخل أي رسوم إضافية في خانتها؛ الإجمالي التقديري = مجموع تكلفة الشرائح + الرسوم.</li><li>يمكنك فتح «تعديل أسعار الشرائح» لتغيير الأسعار يدويًا حسب تعريفتك.</li></ol>
+        <p class="muted">الأسعار الظاهرة افتراضية للتوضيح وليست تأكيدًا للتعريفة الرسمية الحالية. الفاتورة الفعلية قد تشمل بنودًا أخرى وتختلف حسب نوع العداد والاستخدام.</p>
+      </details>
+      <p class="muted">الحاسبة تعمل دون إنترنت؛ يلزم إدخال الأسعار الصحيحة يدويًا لتكون النتيجة أقرب لفاتورتك.</p>
     </div>
   </section>
 
@@ -407,8 +407,8 @@ button:disabled{opacity:.6;cursor:wait}
     </div>
   </section>
 
-  
-  <!-- 10. أكواد الشبكات -->
+  <!-- 9. المحافظ والتحويلات -->
+<!-- 10. أكواد الشبكات -->
   <section class="page" id="codes">
     <button class="secondary back" onclick="showPage('home')">← الرئيسية</button>
     <h2>📱 أكواد شركات المحمول المصرية</h2>
@@ -448,7 +448,7 @@ button:disabled{opacity:.6;cursor:wait}
   <section class="page" id="world">
     <button class="secondary back" onclick="showPage('home')">← الرئيسية</button>
     <h2>🌍 الساعة العالمية</h2>
-    <div id="clocks"></div>
+    <div class="grid" id="clocks"></div>
   </section>
 
   <!-- 14. التواريخ والأعمار -->
@@ -481,21 +481,21 @@ button:disabled{opacity:.6;cursor:wait}
 
 
 
-  
-  <!-- المترجم متعدد اللغات -->
+  <!-- مولّد كلمات المرور -->
+<!-- البطاقة الشخصية الرقمية -->
+<!-- المترجم متعدد اللغات -->
   <section class="page" id="translator">
-    <button class="secondary back" onclick="showPage('home')">← الرئيسية</button><h2>🌐 المترجم الفوري</h2>
+    <button class="secondary back" onclick="showPage('home')">← الرئيسية</button><h2>🌐 المترجم متعدد اللغات</h2>
     <div class="card">
-      <div class="row" style="align-items:flex-end"><div><label>من</label><select id="translateFrom"><option value="auto">اكتشاف تلقائي</option><option value="ar">العربية</option><option value="en">الإنجليزية</option><option value="fr">الفرنسية</option><option value="de">الألمانية</option><option value="es">الإسبانية</option><option value="it">الإيطالية</option><option value="tr">التركية</option><option value="ru">الروسية</option><option value="pt">البرتغالية</option><option value="zh">الصينية</option><option value="ja">اليابانية</option><option value="ko">الكورية</option><option value="hi">الهندية</option><option value="nl">الهولندية</option><option value="el">اليونانية</option></select></div><button class="secondary swap" onclick="swapTranslation()" title="عكس اللغتين">⇄</button><div><label>إلى</label><select id="translateTo"><option value="en">الإنجليزية</option><option value="ar">العربية</option><option value="fr">الفرنسية</option><option value="de">الألمانية</option><option value="es">الإسبانية</option><option value="it">الإيطالية</option><option value="tr">التركية</option><option value="ru">الروسية</option><option value="pt">البرتغالية</option><option value="zh">الصينية</option><option value="ja">اليابانية</option><option value="ko">الكورية</option><option value="hi">الهندية</option><option value="nl">الهولندية</option><option value="el">اليونانية</option></select></div></div>
-      <div class="tbox"><textarea id="translateInput" rows="4" maxlength="2000" placeholder="اكتب أو الصق نصًا، أو اضغط 🎤 وتكلم..." oninput="countChars()"></textarea><div class="tools"><span id="charCount">0 حرف</span><button class="copy" id="micBtn" onclick="startVoice()" title="إدخال صوتي">🎤</button></div></div>
-      <button class="primary" id="trBtn" onclick="translateTextNow()">ترجم</button>
-      <label style="display:block;margin-top:14px">الترجمة</label><textarea id="translateOutput" rows="4" readonly placeholder="ستظهر الترجمة هنا"></textarea>
-      <div class="row"><button class="secondary" onclick="copyText($('translateOutput').value)">📋 نسخ</button><button class="secondary" onclick="speakTranslation()">🔊 نطق</button><button class="secondary" onclick="addFav()">⭐ حفظ</button><button class="secondary" onclick="shareTranslation()">💬 واتساب</button><button class="secondary" onclick="clearTranslation()">🗑️ مسح</button></div>
-      <p id="translateStatus" class="muted">الترجمة آلية وتحتاج إنترنت، وقد تكون تقريبية في النصوص القانونية والطبية.</p>
+      <div class="row"><div><label>من اللغة</label><select id="translateFrom"><option value="auto">اكتشاف تلقائي</option><option value="ar">العربية</option><option value="en">الإنجليزية</option><option value="fr">الفرنسية</option><option value="de">الألمانية</option><option value="es">الإسبانية</option><option value="it">الإيطالية</option><option value="tr">التركية</option><option value="ru">الروسية</option><option value="pt">البرتغالية</option><option value="zh">الصينية</option><option value="ja">اليابانية</option><option value="ko">الكورية</option><option value="hi">الهندية</option><option value="nl">الهولندية</option><option value="el">اليونانية</option></select></div>
+      <div><label>إلى اللغة</label><select id="translateTo"><option value="en">الإنجليزية</option><option value="ar">العربية</option><option value="fr">الفرنسية</option><option value="de">الألمانية</option><option value="es">الإسبانية</option><option value="it">الإيطالية</option><option value="tr">التركية</option><option value="ru">الروسية</option><option value="pt">البرتغالية</option><option value="zh">الصينية</option><option value="ja">اليابانية</option><option value="ko">الكورية</option><option value="hi">الهندية</option><option value="nl">الهولندية</option><option value="el">اليونانية</option></select></div></div>
+      <label>النص المراد ترجمته</label><textarea id="translateInput" rows="5" placeholder="اكتب أو الصق نصًا..."></textarea>
+      <div class="row"><button class="primary" onclick="translateTextNow()">ترجم النص</button><button class="secondary" onclick="swapTranslation()">⇄ عكس اللغتين</button></div>
+      <label>الترجمة</label><textarea id="translateOutput" rows="5" readonly placeholder="ستظهر الترجمة هنا"></textarea>
+      <div class="row"><button class="secondary" onclick="copyText($('translateOutput').value)">نسخ الترجمة</button><button class="secondary" onclick="speakTranslation()">🔊 نطق</button><button class="secondary" onclick="clearTranslation()">مسح</button></div>
+      <p id="translateStatus" class="muted">يدعم لغات متعددة عبر خدمة ترجمة على الإنترنت. قد تكون الترجمة آلية وتقريبية، خصوصًا في النصوص القانونية والطبية والمتخصصة.</p>
     </div>
-    <div class="card"><h3>🧳 جمل جاهزة</h3><p class="muted" style="margin:0">اضغط على الجملة وهتتترجم للغة اللي اخترتها في «إلى».</p><div class="chips" id="phraseCats"></div><div id="phraseList"></div></div>
-    <div class="card"><h3>⭐ المفضلة</h3><div id="favList"></div></div>
-    <div class="card"><div class="row"><h3 style="flex:1">🕘 آخر الترجمات</h3><button class="secondary" onclick="clearTranslationHistory()">مسح الكل</button></div><div id="translationHistory"></div></div>
+    <div class="card"><div class="row"><h3 style="flex:1">🕘 سجل الترجمات</h3><button class="secondary" onclick="clearTranslationHistory()">مسح السجل</button></div><div id="translationHistory" class="muted">لا توجد ترجمات محفوظة.</div></div>
   </section>
 
   <!-- منشئ السيرة الذاتية -->
@@ -514,58 +514,16 @@ button:disabled{opacity:.6;cursor:wait}
       <label>الدورات والشهادات</label><textarea id="cvCourses" rows="3" placeholder="اسم الدورة والجهة والسنة"></textarea>
       <button class="success" style="width:100%" onclick="previewCV()">معاينة السيرة الذاتية</button>
     </div>
-    <div class="card"><button class="success" style="width:100%" onclick="showPage('interview')">🎤 تحضير المقابلة الشخصية</button></div>
     <div class="card"><div id="cvPreview" class="cv-paper"><p class="muted">املأ البيانات ثم اضغط معاينة.</p></div><button class="primary" onclick="exportCV()">🖨️ تصدير / حفظ PDF</button><p class="muted">اختر «حفظ كملف PDF» من نافذة الطباعة. راجع بياناتك قبل مشاركة السيرة.</p></div>
+    <div class="card" id="interviewArea"><h3>🎤 التحضير للمقابلة الشخصية</h3><p class="muted">اختر نوع المقابلة، أجب عن الأسئلة واحدًا تلو الآخر، ثم احصل على ملاحظات عملية. التقييم آلي مبدئي وليس حكمًا على كفاءتك.</p><label>نوع المقابلة</label><select id="interviewType"><option value="general">مقابلة عامة / وظيفة</option><option value="student">مقابلة دراسية / منحة</option><option value="tech">مقابلة تقنية / برمجة</option></select><button class="primary" onclick="startInterview()">ابدأ التدريب</button><div id="interviewQuestion" class="notice hidden"></div><label id="interviewAnswerLabel" class="hidden">إجابتك</label><textarea id="interviewAnswer" rows="4" class="hidden" placeholder="اكتب إجابتك كما لو كنت أمام مسؤول المقابلة..."></textarea><div class="row"><button id="interviewSubmit" class="success hidden" onclick="submitInterviewAnswer()">قيّم إجابتي والسؤال التالي</button><button class="secondary" onclick="resetInterview()">إعادة التدريب</button></div><div id="interviewFeedback" class="result"></div></div>
   </section>
 
-  <!-- ميزات جديدة -->
-  <section class="page" id="fakecall">
-    <button class="secondary back" onclick="showPage('home')">← الرئيسية</button>
-    <h2>📞 المكالمة الوهمية</h2>
-    <div class="notice">للخروج من المواقف المحرجة: الموبايل يرن كأن حد بيتصل بيك. سيب الصفحة مفتوحة والشاشة شغالة وارفع الصوت. الاهتزاز مش بيشتغل على الآيفون.</div>
-    <div class="card"><label>اسم المتصل</label><input id="fcName" placeholder="ماما" maxlength="30">
-    <label>الرنين بعد</label><select id="fcDelay"><option value="0">فوراً</option><option value="5">5 ثواني</option><option value="10" selected>10 ثواني</option><option value="30">30 ثانية</option><option value="60">دقيقة</option></select>
-    <button class="danger" style="width:100%;font-size:17px" onclick="startFakeCall()">📞 ابدأ المكالمة</button></div>
-  </section>
+  <section class="page" id="quran"><button class="secondary back" onclick="showPage('home')">← الرئيسية</button><h2>📖 خطة ختم القرآن الكريم</h2><div class="card"><p class="muted">عدد صفحات المصحف الافتراضي 604 صفحات. يمكنك تغيير العدد إذا كنت تستخدم طبعة مختلفة.</p><label>عايز تختم في كام يوم؟</label><input id="quranDays" type="number" min="1" max="365" value="40"><label>عدد صفحات المصحف</label><input id="quranPages" type="number" min="1" max="2000" value="604"><button class="primary" onclick="buildQuranPlan()">إنشاء جدول الختم</button><div id="quranSummary" class="result"></div></div><div class="card"><div class="row"><h3 style="flex:1">جدول القراءة اليومي</h3><button class="secondary" onclick="resetQuranProgress()">تصفير المتابعة</button></div><div id="quranPlan" class="muted">أدخل عدد الأيام لإنشاء خطتك.</div></div></section>
+<section class="page" id="fakecall"><button class="secondary back" onclick="showPage('home')">← الرئيسية</button><h2>📞 وضع المكالمة الوهمية</h2><div class="card"><p class="muted">محاكاة اتصال وارد داخل الصفحة فقط؛ لا يتم إجراء مكالمة حقيقية ولا الاتصال بأي شخص.</p><label>اسم المتصل الذي سيظهر</label><input id="fakeCallerName" maxlength="35" placeholder="مثال: أحمد" value="اتصال وارد"><label>تأخير الرنين (ثوانٍ)</label><select id="fakeCallDelay"><option value="0">فوري</option><option value="5">5 ثوانٍ</option><option value="10">10 ثوانٍ</option><option value="15">15 ثانية</option></select><button class="success" style="width:100%" onclick="startFakeCall()">📲 تشغيل المكالمة الوهمية</button><div id="fakeCallStatus" class="muted"></div></div></section>
+<section class="page" id="numwords"><button class="secondary back" onclick="showPage('home')">← الرئيسية</button><h2>🔢 تحويل الأرقام إلى كلمات</h2><div class="card"><label>اكتب الرقم</label><input id="numberInput" type="text" inputmode="numeric" placeholder="مثال: 1500" dir="ltr"><button class="primary" onclick="convertNumberToWords()">تحويل إلى كلمات</button><div id="numberWordsResult" class="result"></div><button class="secondary" onclick="copyText($('numberWordsResult').textContent)">نسخ النتيجة</button><p class="muted">يدعم الأعداد الصحيحة الموجبة حتى أقل من تريليون.</p></div></section>
+<section class="page" id="about"><button class="secondary back" onclick="showPage('home')">← الرئيسية</button><h2>عن مشروع سَنَد</h2><div class="card"><h3>المعلومة الصح في الوقت الصح</h3><p>سَنَد مشروع أدوات رقمية يومية يهدف إلى جمع الخدمات العملية والمعلومات الأساسية في واجهة واحدة سهلة الاستخدام.</p><h3>أهداف المشروع</h3><ul><li>تسهيل الوصول إلى أدوات مفيدة.</li><li>دعم التنظيم والتعلم والإنتاجية.</li><li>تعزيز الوعي بالأمان الرقمي.</li><li>تقديم تجربة عربية مناسبة للموبايل.</li></ul><h3>التقنيات المستخدمة</h3><p>HTML وCSS وJavaScript وLocalStorage، مع بعض الخدمات الخارجية الاختيارية التي تتطلب الإنترنت.</p><p><b>جدو ازلاتان</b></p></div></section>
 
-  <section class="page" id="quran">
-    <button class="secondary back" onclick="showPage('home')">← الرئيسية</button>
-    <h2>📖 خطة ختمة القرآن</h2>
-    <div class="card"><label>عايز تختم في كام يوم؟</label><input id="qDays" type="number" min="1" max="604" value="30" inputmode="numeric"><button class="success" style="width:100%" onclick="makeKhatma()">📅 اعمل الجدول</button></div>
-    <div class="card" id="qBox" style="display:none"><div class="result" id="qSum"></div><div class="bar"><i id="qBar" style="width:0%"></i></div><p class="muted" id="qPct"></p><div id="qList"></div><button class="secondary" style="width:100%;margin-top:10px" onclick="resetKhatma()">🗑️ إلغاء الخطة</button></div>
-  </section>
-
-  <section class="page" id="scam">
-    <button class="secondary back" onclick="showPage('home')">← الرئيسية</button>
-    <h2>🕵️ كاشف الروابط المشبوهة</h2>
-    <div class="notice">الكاشف بيحلل شكل الرابط وعلامات النصب الشائعة من غير ما يدخل الموقع. النتيجة تقدير مش ضمان 100%، ولو في شك ما تدخلش بياناتك.</div>
-    <div class="card"><label>الصق الرابط هنا</label><input id="scUrl" dir="ltr" placeholder="https://example.com" autocapitalize="off" autocomplete="off"><button class="primary" onclick="checkLink()">🔎 افحص الرابط</button><div id="scOut"></div></div>
-  </section>
-
-  <section class="page" id="numwords">
-    <button class="secondary back" onclick="showPage('home')">← الرئيسية</button>
-    <h2>🔢 تحويل الأرقام إلى كلام</h2>
-    <div class="card"><label>اكتب الرقم</label><input id="nwIn" inputmode="decimal" placeholder="1500" oninput="convNum()"><label>العملة</label><select id="nwCur" onchange="convNum()"><option value="">بدون عملة</option><option value="egp">جنيه مصري</option></select>
-    <div class="result" id="nwOut">اكتب رقم لتظهر الكتابة هنا</div><button class="secondary" style="width:100%" onclick="copyText($('nwOut').textContent)">📋 نسخ</button></div>
-  </section>
-  <section class="page" id="interview">
-    <button class="secondary back" onclick="showPage('cv')">← منشئ CV</button>
-    <h2>🎤 تحضير المقابلة الشخصية</h2>
-    <div class="notice">اختار الفئة المناسبة ليك، اقرأ السؤال وجاوب بصوت عالي كأنك قدّام اللجنة، وبعدها شوف النصيحة.</div>
-    <div class="card"><label>نوع المقابلة</label><select id="ivCat" onchange="ivReset()"><option value="job">💼 وظيفة وشركات</option><option value="uni">🎓 طلاب الجامعة (قبول، تدريب، نشاط طلابي)</option><option value="school">🏫 طلاب المدرسة (قبول، مسابقة، اتحاد طلاب)</option><option value="grant">🏆 منح ومسابقات وعمل تطوعي</option><option value="project">📋 مناقشة مشروع أمام المدرس أو اللجنة</option></select>
-    <div class="muted" id="ivNum"></div><div class="result" id="ivQ" style="color:var(--text)">اضغط «سؤال جديد» لتبدأ</div><details id="ivTip" style="display:none"><summary>💡 نصيحة للإجابة</summary><p class="muted" id="ivT"></p></details><button class="success" style="width:100%;margin-top:12px" onclick="nextQ()">🎲 سؤال جديد</button></div>
-  </section>
-
-  <section class="page" id="about">
-    <button class="secondary back" onclick="showPage('home')">← الرئيسية</button>
-    <h2>ℹ️ عن المشروع</h2>
-    <div class="card"><h3>💡 فكرة سَنَد</h3><p class="muted">سَنَد دليل رقمي عربي يجمع في مكان واحد كل ما يحتاجه الشخص في يومه ووقت الطوارئ: استغاثة بالموقع، إسعافات أولية، بطاقة طبية، حاسبات، أدوات QR، مترجم، وغيرها. يعمل من المتصفح مباشرة وبدون تسجيل، وبياناتك تبقى على جهازك.</p></div>
-    <div class="card"><h3>🎯 الأهداف</h3><ul class="muted"><li>توفير المعلومة والأداة الصحيحة في الوقت الصحيح.</li><li>مساعدة المستخدم في مواقف الطوارئ بسرعة وبخطوات واضحة.</li><li>تبسيط الحسابات والخدمات اليومية في تطبيق واحد.</li><li>الحفاظ على خصوصية المستخدم بتخزين البيانات محلياً.</li><li>واجهة عربية بسيطة تعمل على الموبايل والكمبيوتر.</li></ul></div>
-    <div class="card"><h3>⭐ صفحتي على فيسبوك</h3><div class="item"><b>Gedo Kazem</b><a class="copy" href="https://www.facebook.com/share/1EoMzgqQa7/" target="_blank" rel="noopener">زيارة صفحتي</a></div><button class="secondary" style="width:100%" onclick="copyText('https://www.facebook.com/share/1EoMzgqQa7/')">📋 نسخ رابط صفحتي</button></div>
-    <div class="card"><p class="muted">تصميم وتطوير: GEDO</p></div>
-  </section>
-
-<footer>سَنَد | SANAD<br>المعلومة الصح في الوقت الصح.<br><a href="#" onclick="showPage('about');return false" style="color:var(--primary);font-weight:bold;text-decoration:none">ℹ️ عن المشروع</a></footer>
+<footer>سَنَد | SANAD<br>المعلومة الصح في الوقت الصح — جدو ازلاتان</footer>
 </main>
 
 <nav class="tabs">
@@ -576,10 +534,8 @@ button:disabled{opacity:.6;cursor:wait}
   <button onclick="showPage('qr',this)"><span>🔳</span>QR</button>
 </nav>
 
+<div id="fakeCallOverlay" class="call-overlay"><div><div style="font-size:13px;color:#cbd5e1">مكالمة واردة</div><div class="call-name" id="fakeCallerDisplay">اتصال وارد</div><div class="call-state" id="fakeCallState">مكالمة واردة • محاكاة</div><div class="call-actions"><button class="call-answer" aria-label="رد" onclick="answerFakeCall()">✓</button><button class="call-decline" aria-label="إنهاء" onclick="endFakeCall()">✕</button></div><p style="color:#9ca3af;font-size:12px;margin-top:28px">محاكاة داخل سَنَد — لا توجد مكالمة حقيقية</p></div></div>
 <div id="toast"></div>
-<div class="callscr" id="callScreen"><div><div class="avatar" id="callAv">👤</div><h1 id="callName" style="margin:0 0 6px"></h1><div id="callStat" style="opacity:.8;font-size:17px">مكالمة واردة...</div></div><div class="cbtns" id="callBtns"><button class="cbtn red" onclick="endFakeCall()">✖</button><button class="cbtn green" onclick="answerFakeCall()">📞</button></div></div>
-<div class="welcome" id="welcome"><div style="font-size:56px">🤝</div><h1 style="margin:8px 0">أهلاً بك في سَنَد</h1><p style="max-width:380px;line-height:1.9;opacity:.92">دليلك الشامل للحياة اليومية والطوارئ: استغاثة، إسعافات أولية، أدوات وحاسبات وخدمات تسهّل يومك. كله في مكان واحد وبدون تسجيل.</p><button class="success" style="font-size:17px;padding:13px 34px" onclick="closeWelcome()">ابدأ الآن ←</button></div>
-
 
 <script>
 const $=id=>document.getElementById(id);
@@ -590,10 +546,9 @@ const sv=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
 function toast(m){const t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(t.x);t.x=setTimeout(()=>t.style.display='none',2400)}
 
 function showPage(id,btn){
-  const prevEl=document.querySelector('.page.active'),prevId=prevEl?prevEl.id:'';
-  if(prevId==='home'&&id!=='home')window.homeY=window.scrollY;
   if(id!=='qr'&&typeof stopScan==='function')stopScan();
   document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  if(!$(id))return;
   $(id).classList.add('active');
   document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('selected'));
   if(btn)btn.classList.add('selected');
@@ -602,8 +557,7 @@ function showPage(id,btn){
     if(id in map)document.querySelectorAll('.tabs button')[map[id]].classList.add('selected');
   }
   if(id==='home'){$('search').value='';searchAll('');}
-  if(id==='world')updateClocks();
-  window.scrollTo(0,(id==='home'&&prevId!=='home')?(window.homeY||0):0);
+  window.scrollTo(0,0);
 }
 
 function toggleDark(){
@@ -630,7 +584,6 @@ function searchAll(q){
     const matches=!q||(t.dataset.search||'').toLowerCase().includes(q)||t.innerText.toLowerCase().includes(q);
     t.style.display=matches&&!t.classList.contains('is-hidden')?'flex':'none';
   });
-  document.querySelectorAll('#mainTiles .group').forEach(g=>{g.style.display=[...g.querySelectorAll('.tile')].some(t=>t.style.display!=='none')?'':'none';});
   if(q && !$('home').classList.contains('active'))showPage('home');
 }
 
@@ -840,6 +793,15 @@ function goldCalc(){
   $('goldResult').innerHTML=`<div class="item"><span>سعر الجرام حسب العيار</span><b>${metalPerGram.toLocaleString('ar-EG',{maximumFractionDigits:2})} ج.م</b></div><div class="item"><span>قيمة الذهب الخام</span><b>${metal.toLocaleString('ar-EG',{maximumFractionDigits:2})} ج.م</b></div><div class="item"><span>إجمالي المصنعية</span><b>${makingTotal.toLocaleString('ar-EG',{maximumFractionDigits:2})} ج.م</b></div><div class="item"><span>رسوم إضافية</span><b>${extra.toLocaleString('ar-EG',{maximumFractionDigits:2})} ج.م</b></div><div style="font-size:22px;margin-top:8px">الإجمالي التقديري: <b>${total.toLocaleString('ar-EG',{maximumFractionDigits:2})} جنيه</b></div>`;
 }
 
+// 9. المحافظ
+const W=[
+['📱 فودافون كاش','اطلب *9# أو استخدم تطبيق أنا فودافون الرسمي|اختر تحويل الأموال ثم أدخل رقم المستلم والمبلغ|راجع اسم المستلم والمبلغ الظاهرين قبل التأكيد|أدخل الرقم السري بنفسك على هاتفك ولا تمليه على أحد|احتفظ برسالة تأكيد العملية، وللسحب أو الإيداع استخدم منفذًا معتمدًا أو القنوات الرسمية'],
+['🟠 أورنج كاش','اطلب #7115# أو استخدم تطبيق Orange الرسمي|اختر تحويل الأموال وأدخل رقم المستلم والمبلغ|راجع بيانات المستلم جيدًا قبل التأكيد|أدخل الرقم السري بنفسك ولا تشاركه|يمكنك مراجعة خدمات المحفظة ورصيدها من القائمة الرسمية أو خدمة العملاء 7770'],
+['🟢 اتصالات كاش (e& money)','اطلب *777# أو استخدم تطبيق e& money الرسمي|اختر تحويل أموال وأدخل رقم المستلم والمبلغ|راجع بيانات العملية قبل التأكيد|أدخل الرقم السري بنفسك ولا تشاركه|استخدم خدمة العملاء الرسمية عند وجود مشكلة'],
+['🔵 وي باي (WE Pay)','اطلب *7# أو استخدم تطبيق WE Pay الرسمي|اختر التحويل وأدخل بيانات المستلم والمبلغ|راجع الاسم والمبلغ قبل التأكيد|لا تشارك الرقم السري أو رمز OTP|احتفظ بإشعار العملية وتواصل مع دعم WE الرسمي عند وجود مشكلة'],
+['🏦 تطبيق إنستا باي (InstaPay)','حمّل التطبيق الرسمي من المتجر المعتمد فقط|سجل برقم هاتفك المسجل لدى البنك وأنشئ عنوان دفع لحظي (IPA)|اختر إرسال نقود وحدد وسيلة التحويل|أدخل بيانات المستفيد والمبلغ ثم راجع اسم المستفيد بالكامل|أكد العملية بنفسك باستخدام الرقم السري IPN PIN ولا تشاركه مع أي شخص|تحقق من ظهور العملية في حسابك ولا تعتمد على صورة إيصال يرسلها الطرف الآخر']
+];
+$('walL').innerHTML=W.map(a=>`<details class="card"><summary>${a[0]}</summary><ol>${a[1].split('|').map(s=>'<li>'+s+'</li>').join('')}</ol></details>`).join('');
 
 // 10. أكواد الشبكات
 const networkCodes={
@@ -916,23 +878,21 @@ function downloadQR(){
 }
 
 // 13. الساعة العالمية
-const REG=[
-['🕌 مصر والعالم العربي',[['🇪🇬 القاهرة','Africa/Cairo'],['🇪🇬 نزلة سلمان – أسيوط','Africa/Cairo','⭐ قريتنا'],['🇸🇦 الرياض','Asia/Riyadh'],['🇸🇦 مكة المكرمة','Asia/Riyadh'],['🇦🇪 دبي','Asia/Dubai'],['🇰🇼 الكويت','Asia/Kuwait'],['🇶🇦 الدوحة','Asia/Qatar'],['🇧🇭 المنامة','Asia/Bahrain'],['🇴🇲 مسقط','Asia/Muscat'],['🇮🇶 بغداد','Asia/Baghdad'],['🇯🇴 عمّان','Asia/Amman'],['🇱🇧 بيروت','Asia/Beirut'],['🇲🇦 الرباط','Africa/Casablanca'],['🇹🇳 تونس','Africa/Tunis'],['🇩🇿 الجزائر','Africa/Algiers']]],
-['🏰 أوروبا وروسيا',[['🇷🇺 موسكو','Europe/Moscow'],['🇷🇺 سانت بطرسبرج','Europe/Moscow'],['🇷🇺 فلاديفوستوك','Asia/Vladivostok'],['🇹🇷 إسطنبول','Europe/Istanbul'],['🇬🇧 لندن','Europe/London'],['🇫🇷 باريس','Europe/Paris'],['🇩🇪 برلين','Europe/Berlin'],['🇮🇹 روما','Europe/Rome'],['🇪🇸 مدريد','Europe/Madrid'],['🇳🇱 أمستردام','Europe/Amsterdam'],['🇬🇷 أثينا','Europe/Athens']]],
-['🏯 آسيا',[['🇨🇳 بكين','Asia/Shanghai'],['🇯🇵 طوكيو','Asia/Tokyo'],['🇰🇷 سيول','Asia/Seoul'],['🇮🇳 نيودلهي','Asia/Kolkata'],['🇵🇰 إسلام آباد','Asia/Karachi'],['🇮🇩 جاكرتا','Asia/Jakarta'],['🇲🇾 كوالالمبور','Asia/Kuala_Lumpur'],['🇸🇬 سنغافورة','Asia/Singapore']]],
-['🌎 الأمريكتان وباقي العالم',[['🇺🇸 نيويورك','America/New_York'],['🇺🇸 لوس أنجلوس','America/Los_Angeles'],['🇨🇦 تورونتو','America/Toronto'],['🇧🇷 ساو باولو','America/Sao_Paulo'],['🇿🇦 جوهانسبرج','Africa/Johannesburg'],['🇦🇺 سيدني','Australia/Sydney'],['🇳🇿 أوكلاند','Pacific/Auckland']]]
+const cities=[
+['🇪🇬 القاهرة','Africa/Cairo'],['🇪🇬 نزلة سلمان – أسيوط','Africa/Cairo'],['🇸🇦 الرياض','Asia/Riyadh'],
+['🇸🇦 مكة المكرمة','Asia/Riyadh'],['🇦🇪 دبي','Asia/Dubai'],['🇰🇼 الكويت','Asia/Kuwait'],
+['🇶🇦 الدوحة','Asia/Qatar'],['🇯🇴 عمّان','Asia/Amman'],['🇲🇦 الرباط','Africa/Casablanca'],
+['🇹🇷 إسطنبول','Europe/Istanbul'],['🇩🇪 برلين','Europe/Berlin'],['🇫🇷 باريس','Europe/Paris'],
+['🇬🇧 لندن','Europe/London'],['🇺🇸 نيويورك','America/New_York'],['🇺🇸 لوس أنجلوس','America/Los_Angeles'],
+['🇯🇵 طوكيو','Asia/Tokyo'],['🇦🇺 سيدني','Australia/Sydney'],['🇳🇿 أوكلاند','Pacific/Auckland']
 ];
-const wall=(d,tz)=>new Date(d.toLocaleString('en-US',{timeZone:tz}));
 function updateClocks(){
-  if(!$('world').classList.contains('active'))return;
-  const now=new Date(),base=wall(now,'Africa/Cairo');
-  $('clocks').innerHTML=REG.map(([t,list])=>`<h3 class="rhead">${t}</h3><div class="grid">`+list.map(c=>{
+  const now=new Date();
+  $('clocks').innerHTML=cities.map((c,i)=>{
     const time=new Intl.DateTimeFormat('ar-EG',{timeZone:c[1],hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true}).format(now);
     const date=new Intl.DateTimeFormat('ar-EG',{timeZone:c[1],weekday:'long',day:'numeric',month:'long'}).format(now);
-    const d=Math.round((wall(now,c[1])-base)/18e5)/2;
-    const diff=d===0?'نفس توقيت القاهرة':d>0?`بعد القاهرة بـ ${d} ساعة`:`قبل القاهرة بـ ${-d} ساعة`;
-    return `<div class="card clock"><b>${c[0]}</b><div class="time">${time}</div><div class="date">${date}</div><small>${c[2]||diff}</small>${c[2]?`<small style="display:block">${diff}</small>`:''}</div>`;
-  }).join('')+'</div>').join('');
+    return `<div class="card clock"><b>${c[0]}</b><div class="time">${time}</div><div class="date">${date}</div>${i===1?'<small>⭐ قريتنا</small>':''}</div>`;
+  }).join('');
 }
 updateClocks();setInterval(updateClocks,1000);
 
@@ -965,16 +925,7 @@ function startCountdown(){
   };tick();countdownTimer=setInterval(tick,1000);
 }
 
-// 15. الحاسبة
-function calc(v){$('calcDisplay').value+=v}
-function clearCalc(){$('calcDisplay').value=''}
-function calculate(){
-  const s=$('calcDisplay').value;if(!s||!/^[0-9+*/().\-\s]+$/.test(s))return toast('عملية غير صالحة');
-  try{const r=Function('"use strict";return ('+s+')')();if(!Number.isFinite(r))throw 0;$('calcDisplay').value=String(Number(r.toFixed(10)));}
-  catch(e){toast('راجع العملية الحسابية')}
-}
-
-// 16. الوحدات
+// 15. الوحدات
 const units={length:{'متر':1,'كيلومتر':1000,'سنتيمتر':.01,'ملليمتر':.001,'قدم':.3048},weight:{'كيلوجرام':1,'جرام':.001,'طن':1000,'رطل':.453592},temp:{'مئوية':1,'فهرنهايت':2,'كلفن':3}};
 function updateUnits(){
   const keys=Object.keys(units[$('unitType').value]);
@@ -982,7 +933,7 @@ function updateUnits(){
   $('unitTo').innerHTML=keys.map(x=>`<option>${x}</option>`).join('');
   if(keys.length>1)$('unitTo').selectedIndex=1;
 }
-if($('unitType'))updateUnits();
+updateUnits();
 function convertUnit(){
   const v=Number($('unitValue').value),type=$('unitType').value;if(!$('unitValue').value||!Number.isFinite(v))return toast('اكتب قيمة صحيحة');
   const a=$('unitFrom').value,b=$('unitTo').value;let out;
@@ -991,49 +942,42 @@ function convertUnit(){
   $('unitResult').textContent=out.toLocaleString('en-US',{maximumFractionDigits:5})+' '+b;
 }
 
+// قاموس وعبارات محفوظة محليًا: عربي/إنجليزي دون اتصال
+const offlineDictionary={
+'ماء':'water','مياه':'water','طعام':'food','أكل':'food','خبز':'bread','قهوة':'coffee','شاي':'tea','حليب':'milk','بيت':'house','منزل':'home','مدرسة':'school','جامعة':'university','كتاب':'book','قلم':'pen','هاتف':'phone','هاتف محمول':'mobile phone','سيارة':'car','حافلة':'bus','قطار':'train','طائرة':'airplane','شارع':'street','يمين':'right','يسار':'left','أمام':'in front','خلف':'behind','اليوم':'today','غدًا':'tomorrow','أمس':'yesterday','صباح':'morning','مساء':'evening','ليل':'night','صديق':'friend','عائلة':'family','أم':'mother','أب':'father','أخ':'brother','أخت':'sister','سعيد':'happy','حزين':'sad','كبير':'big','صغير':'small','جميل':'beautiful','سريع':'fast','بطيء':'slow','مفتوح':'open','مغلق':'closed','مساعدة':'help','طبيب':'doctor','مستشفى':'hospital','صيدلية':'pharmacy','شرطة':'police','إسعاف':'ambulance','شكرا':'thank you','مرحبًا':'hello','مرحبا':'hello','وداعًا':'goodbye','نعم':'yes','لا':'no','من فضلك':'please','آسف':'sorry','أين':'where','متى':'when','لماذا':'why','كيف':'how','كم':'how much','جيد':'good','سيئ':'bad','عمل':'work','مال':'money','وقت':'time','اسم':'name','جميل':'beautiful','مهم':'important'
+};
+const offlinePhrases={
+ daily:[['مرحبًا، كيف حالك؟','Hello, how are you?'],['أنا بخير، شكرًا','I am fine, thank you'],['من فضلك','Please'],['شكرًا جزيلًا','Thank you very much'],['أنا لا أفهم','I do not understand'],['هل يمكنك التحدث ببطء؟','Can you speak slowly?'],['أعد من فضلك','Please repeat'],['أين الحمام؟','Where is the bathroom?']],
+ travel:[['أين محطة القطار؟','Where is the train station?'],['أريد الذهاب إلى هذا العنوان','I want to go to this address'],['كم سعر التذكرة؟','How much is the ticket?'],['متى تصل الحافلة؟','When does the bus arrive?'],['أحتاج سيارة أجرة','I need a taxi'],['هل هذا المقعد فارغ؟','Is this seat free?']],
+ shopping:[['كم سعر هذا؟','How much is this?'],['هذا غالي جدًا','This is very expensive'],['هل يوجد مقاس آخر؟','Is there another size?'],['أريد الدفع نقدًا','I want to pay in cash'],['أين أقرب مطعم؟','Where is the nearest restaurant?'],['من فضلك أحضر القائمة','Please bring the menu']],
+ emergency:[['أحتاج إلى مساعدة','I need help'],['اتصل بالإسعاف من فضلك','Please call an ambulance'],['أين أقرب مستشفى؟','Where is the nearest hospital?'],['أنا تائه','I am lost'],['لا أشعر أنني بخير','I do not feel well'],['اتصل بالشرطة من فضلك','Please call the police']],
+ study:[['ما اسمك؟','What is your name?'],['اسمي ...','My name is ...'],['أنا طالب','I am a student'],['أين المدرسة؟','Where is the school?'],['هل يمكنك مساعدتي في هذا السؤال؟','Can you help me with this question?'],['أنا أتعلم الإنجليزية','I am learning English']]
+};
+function translateOfflineWord(){const raw=$('offlineWord').value.trim().toLowerCase();if(!raw)return toast('اكتب كلمة أولًا');const dir=$('offlineDirection').value;let result='';if(dir==='ar-en'){result=offlineDictionary[raw]||offlineDictionary[raw.replace(/[ًٌٍَُِّْ]/g,'')];}else{const key=Object.keys(offlineDictionary).find(k=>offlineDictionary[k].toLowerCase()===raw);result=key;}$('offlineWordResult').textContent=result?`الترجمة: ${result}`:'الكلمة غير موجودة في القاموس المحلي. جرّب كلمة أبسط أو استخدم الترجمة المتصلة بالإنترنت.';}
+function renderOfflinePhrases(){const list=offlinePhrases[$('phraseCategory').value]||[];$('offlinePhrases').innerHTML=list.map((p,i)=>`<button class="phrase-button" onclick="showOfflinePhrase(${i})">${esc(p[0])}</button>`).join('');$('offlinePhraseResult').textContent='اختر عبارة لعرض ترجمتها.';}
+function showOfflinePhrase(i){const p=(offlinePhrases[$('phraseCategory').value]||[])[i];if(!p)return;$('offlinePhraseResult').innerHTML=`<div><b>${esc(p[0])}</b></div><div dir="ltr" style="margin-top:8px">${esc(p[1])}</div>`;}
+renderOfflinePhrases();
 
-
-// المترجم
+// المترجم متعدد اللغات مع سجل ونطق
 const langLabels={ar:'العربية',en:'الإنجليزية',fr:'الفرنسية',de:'الألمانية',es:'الإسبانية',it:'الإيطالية',tr:'التركية',ru:'الروسية',pt:'البرتغالية',zh:'الصينية',ja:'اليابانية',ko:'الكورية',hi:'الهندية',nl:'الهولندية',el:'اليونانية'};
-const SR={ar:'ar-EG',en:'en-US',ru:'ru-RU',fr:'fr-FR',de:'de-DE',es:'es-ES',it:'it-IT',tr:'tr-TR',pt:'pt-PT',zh:'zh-CN',ja:'ja-JP',ko:'ko-KR',hi:'hi-IN',nl:'nl-NL',el:'el-GR'};
-const PH={'✈️ سفر':['فين أقرب محطة مترو؟','كام سعر التذكرة؟','أنا تايه، ممكن تساعدني؟','فين الفندق ده على الخريطة؟','ممكن تتكلم ببطء من فضلك؟'],
-'🚨 طوارئ':['أنا محتاج مساعدة بسرعة','اتصل بالإسعاف من فضلك','تم سرقة شنطتي','فين أقرب قسم شرطة؟','أنا عندي حساسية من بعض الأدوية'],
-'🏥 مستشفى':['أنا تعبان ومحتاج دكتور','عندي ألم شديد هنا','فين أقرب صيدلية؟','أنا بتناول دواء للضغط','محتاج مترجم في المستشفى'],
-'🍽️ مطعم':['ممكن قائمة الطعام؟','أنا مش باكل لحم الخنزير','ممكن الحساب من فضلك؟','الأكل ده فيه مكسرات؟','ممكن كوباية مياه؟'],
-'🛍️ تسوق':['بكام ده؟','ممكن تخفيض؟','فين غرفة تجربة الملابس؟','هل تقبلوا الدفع بالكارت؟','ممكن إيصال من فضلك؟']};
-let phCat=Object.keys(PH)[0];
-function detectLanguage(t){if(/[\u0600-\u06FF]/.test(t))return'ar';if(/[\u3040-\u30ff]/.test(t))return'ja';if(/[\u4e00-\u9fff]/.test(t))return'zh';if(/[\uac00-\ud7af]/.test(t))return'ko';if(/[\u0400-\u04FF]/.test(t))return'ru';return'en';}
-function countChars(){$('charCount').textContent=$('translateInput').value.length+' حرف';}
-function swapTranslation(){const f=$('translateFrom'),t=$('translateTo'),a=f.value==='auto'?detectLanguage($('translateInput').value):f.value,b=t.value;f.value=b;t.value=a;$('translateInput').value=$('translateOutput').value;$('translateOutput').value='';countChars();}
-function clearTranslation(){$('translateInput').value='';$('translateOutput').value='';$('translateStatus').textContent='اكتب النص ثم اضغط ترجم.';countChars();}
-function startVoice(){const R=window.SpeechRecognition||window.webkitSpeechRecognition;if(!R)return toast('الإدخال الصوتي مش مدعوم في المتصفح ده، جرّب Chrome');const f=$('translateFrom').value,r=new R(),b=$('micBtn');r.lang=SR[f==='auto'?'ar':f]||'ar-EG';b.textContent='🔴';toast('بسمعك... اتكلم دلوقتي');r.onresult=e=>{$('translateInput').value=e.results[0][0].transcript;countChars();translateTextNow()};r.onerror=e=>toast(e.error==='not-allowed'?'اسمح للمتصفح باستخدام الميكروفون':'ما قدرتش أسمعك، جرّب تاني');r.onend=()=>b.textContent='🎤';try{r.start()}catch(e){b.textContent='🎤'}}
-function speakTranslation(){const t=$('translateOutput').value;if(!t)return toast('مفيش ترجمة للنطق');if(!('speechSynthesis'in window))return toast('النطق غير مدعوم في هذا المتصفح');const u=new SpeechSynthesisUtterance(t);u.lang=SR[$('translateTo').value]||$('translateTo').value;speechSynthesis.cancel();speechSynthesis.speak(u);}
-function shareTranslation(){const o=$('translateOutput').value;if(!o)return toast('مفيش ترجمة للمشاركة');window.open('https://wa.me/?text='+encodeURIComponent($('translateInput').value+'\n➜ '+o),'_blank');}
-function renderPhrases(){$('phraseCats').innerHTML=Object.keys(PH).map(k=>`<button class="chip${k===phCat?' on':''}" onclick="phCat='${k}';renderPhrases()">${k}</button>`).join('');$('phraseList').innerHTML=PH[phCat].map((p,i)=>`<button class="ph" onclick="usePhrase(${i})">${p}</button>`).join('');}
-function usePhrase(i){$('translateFrom').value='ar';if($('translateTo').value==='ar')$('translateTo').value='en';$('translateInput').value=PH[phCat][i];countChars();translateTextNow();}
-function listHtml(a,k,empty){return a.map((x,i)=>`<div class="item"><button class="ph" onclick="useList('${k}',${i})"><b>${esc(x.input)}</b><br><span class="muted">${esc(x.output)}</span></button><button class="copy" onclick="delItem('${k}',${i})" title="حذف">✕</button></div>`).join('')||`<p class="muted">${empty}</p>`;}
-function renderFav(){$('favList').innerHTML=listHtml(ls('sanadTransFav',[]),'sanadTransFav','لسه مفيش جمل محفوظة. ترجم وبعدين اضغط ⭐');}
-function renderTranslationHistory(){$('translationHistory').innerHTML=listHtml(ls('sanadTranslationHistory',[]),'sanadTranslationHistory','لا توجد ترجمات محفوظة.');}
-function useList(k,i){const x=ls(k,[])[i];if(!x)return;$('translateInput').value=x.input;$('translateOutput').value=x.output;$('translateFrom').value=x.fromCode||'auto';$('translateTo').value=x.toCode;countChars();window.scrollTo({top:0,behavior:'smooth'});}
-function delItem(k,i){const a=ls(k,[]);a.splice(i,1);sv(k,a);renderFav();renderTranslationHistory();}
+function detectLanguage(text){if(/[\u0600-\u06FF]/.test(text))return'ar';if(/[\\u3040-\\u30ff]/.test(text))return'ja';if(/[\\u4e00-\\u9fff]/.test(text))return'zh';if(/[\\uac00-\\ud7af]/.test(text))return'ko';if(/[\\u0400-\\u04FF]/.test(text))return'ru';return'en';}
+function swapTranslation(){const from=$('translateFrom'),to=$('translateTo');let f=from.value==='auto'?detectLanguage($('translateInput').value):from.value;const t=to.value;from.value=t;to.value=f;$('translateInput').value=$('translateOutput').value;$('translateOutput').value='';}
+function clearTranslation(){$('translateInput').value='';$('translateOutput').value='';$('translateStatus').textContent='اكتب النص ثم اضغط ترجمة.';}
 function clearTranslationHistory(){sv('sanadTranslationHistory',[]);renderTranslationHistory();}
-function addFav(){const o=$('translateOutput').value,i=$('translateInput').value;if(!o)return toast('ترجم الأول وبعدين احفظ');const f=ls('sanadTransFav',[]);if(f.some(x=>x.input===i&&x.output===o))return toast('محفوظة بالفعل ⭐');f.unshift({input:i,output:o,fromCode:$('translateFrom').value,toCode:$('translateTo').value});sv('sanadTransFav',f.slice(0,50));renderFav();toast('⭐ اتحفظت في المفضلة');}
+function renderTranslationHistory(){const h=ls('sanadTranslationHistory',[]);$('translationHistory').innerHTML=h.map((x,i)=>`<details style="margin:8px 0"><summary>${esc(x.from)} ← ${esc(x.to)} • ${esc(x.date)}</summary><p><b>النص:</b> ${esc(x.input)}</p><p><b>الترجمة:</b> ${esc(x.output)}</p><button class="copy" onclick="useTranslationHistory(${i})">استخدام هذه الترجمة</button></details>`).join('')||'لا توجد ترجمات محفوظة.';}
+function useTranslationHistory(i){const x=ls('sanadTranslationHistory',[])[i];if(!x)return;$('translateInput').value=x.input;$('translateOutput').value=x.output;$('translateFrom').value=x.fromCode;$('translateTo').value=x.toCode;}
+function speakTranslation(){const t=$('translateOutput').value;if(!t)return toast('لا يوجد نص لنطقه');if(!('speechSynthesis'in window))return toast('النطق غير مدعوم في هذا المتصفح');const u=new SpeechSynthesisUtterance(t);u.lang=$('translateTo').value;speechSynthesis.cancel();speechSynthesis.speak(u);}
 async function translateTextNow(){
-  const text=$('translateInput').value.trim();if(!text)return toast('اكتب نصًا أولاً');
-  let from=$('translateFrom').value,to=$('translateTo').value;if(from==='auto')from=detectLanguage(text);if(from===to)return toast('اختر لغتين مختلفتين');
-  const st=$('translateStatus'),btn=$('trBtn');
-  if(!navigator.onLine){st.textContent='⚠️ مفيش اتصال بالإنترنت. المترجم محتاج نت.';return;}
-  const chunks=[];let rest=text;while(rest.length>450){let cut=rest.lastIndexOf(' ',450);if(cut<120)cut=450;chunks.push(rest.slice(0,cut));rest=rest.slice(cut).trim();}if(rest)chunks.push(rest);
-  btn.disabled=true;st.textContent='جارٍ الترجمة...';$('translateOutput').value='';
-  try{const out=[];for(let i=0;i<chunks.length;i++){if(chunks.length>1)st.textContent=`جارٍ ترجمة الجزء ${i+1} من ${chunks.length}...`;
-    const ctl=new AbortController(),tm=setTimeout(()=>ctl.abort(),12000);let r;try{r=await fetch('https://api.mymemory.translated.net/get?q='+encodeURIComponent(chunks[i])+'&langpair='+encodeURIComponent(from+'|'+to),{signal:ctl.signal});}finally{clearTimeout(tm);}
-    if(!r.ok)throw Error('http');const d=await r.json();if(d.responseStatus&&+d.responseStatus!==200)throw Error(+d.responseStatus===429?'limit':'api');const v=d?.responseData?.translatedText;if(!v)throw Error('empty');out.push(v);}
-    const result=out.join(' ');$('translateOutput').value=result;st.textContent=`تمت الترجمة من ${langLabels[from]||from} إلى ${langLabels[to]||to}. الترجمة آلية وقد تحتاج مراجعة.`;
-    const hs=ls('sanadTranslationHistory',[]);hs.unshift({input:text,output:result,fromCode:from,toCode:to});sv('sanadTranslationHistory',hs.slice(0,20));renderTranslationHistory();
-  }catch(e){st.textContent=e.name==='AbortError'?'⚠️ الشبكة بطيئة وانتهت المهلة، حاول تاني.':e.message==='limit'?'⚠️ وصلت للحد المجاني للخدمة النهارده، جرّب بعد شوية.':'⚠️ تعذرت الترجمة دلوقتي. تأكد من النت وحاول تاني.';}
-  finally{btn.disabled=false;}
+ const text=$('translateInput').value.trim();if(!text)return toast('اكتب نصًا أولاً');
+ let from=$('translateFrom').value,to=$('translateTo').value;if(from==='auto')from=detectLanguage(text);if(from===to)return toast('اختر لغتين مختلفتين');
+ const chunks=[];let rest=text;while(rest.length>450){let cut=rest.lastIndexOf(' ',450);if(cut<120)cut=450;chunks.push(rest.slice(0,cut));rest=rest.slice(cut).trim();}if(rest)chunks.push(rest);
+ $('translateStatus').textContent='جارٍ الترجمة...';$('translateOutput').value='';
+ try{const out=[];for(let i=0;i<chunks.length;i++){ $('translateStatus').textContent=`جارٍ ترجمة الجزء ${i+1} من ${chunks.length}...`;const url='https://api.mymemory.translated.net/get?q='+encodeURIComponent(chunks[i])+'&langpair='+encodeURIComponent(from+'|'+to);const r=await fetch(url);if(!r.ok)throw Error('network');const d=await r.json();const v=d?.responseData?.translatedText;if(!v)throw Error('empty');out.push(v);}
+ const result=out.join(' ');$('translateOutput').value=result;$('translateStatus').textContent=`تمت الترجمة من ${langLabels[from]||from} إلى ${langLabels[to]||to}. الترجمة آلية وقد تحتاج مراجعة.`;
+ const h=ls('sanadTranslationHistory',[]);h.unshift({input:text,output:result,from:langLabels[from]||from,to:langLabels[to]||to,fromCode:from,toCode:to,date:new Date().toLocaleString('ar-EG')});sv('sanadTranslationHistory',h.slice(0,20));renderTranslationHistory();
+ }catch(e){$('translateStatus').textContent='تعذر الاتصال بخدمة الترجمة. تحقق من الإنترنت وحاول لاحقًا.';}
 }
-renderTranslationHistory();renderFav();renderPhrases();
+renderTranslationHistory();
 
 // منشئ السيرة الذاتية ومعاينتها ثم الطباعة إلى PDF
 function previewCV(){
@@ -1045,204 +989,41 @@ function previewCV(){
 function exportCV(){if(!$('cvPreview').querySelector('h2'))previewCV();if(!$('cvPreview').querySelector('h2'))return;const w=window.open('','_blank');if(!w)return toast('اسمح بفتح نافذة المعاينة لتصدير PDF');const content=$('cvPreview').innerHTML;w.document.write(`<!doctype html><html dir="${$('cvPreview').dir}" lang="${$('cvLang').value}"><meta charset="utf-8"><title>CV</title><style>body{font-family:Arial,Tahoma,sans-serif;color:#17243d;line-height:1.7;padding:28px;max-width:850px;margin:auto}h2{color:#173b72;margin:0}h3{color:#0d9488;border-bottom:1px solid #ddd;padding-bottom:5px}p{white-space:pre-wrap;overflow-wrap:anywhere}@media print{body{padding:0}}</style><body>${content}<script>window.onload=()=>setTimeout(()=>window.print(),300)<\\/script></body></html>`);w.document.close();}
 
 
-// ===== ميزات جديدة =====
-// المكالمة الوهمية
-let callAC,callTimer,ringInt,callTick,callSec=0;
-$('fcName').value=ls('fcName','');
-function beep(){if(!callAC)return;[0,0.5].forEach(t=>{const o=callAC.createOscillator(),g=callAC.createGain(),n=callAC.currentTime+t;o.frequency.value=t?520:440;o.connect(g);g.connect(callAC.destination);g.gain.setValueAtTime(0.0001,n);g.gain.exponentialRampToValueAtTime(0.3,n+0.02);g.gain.exponentialRampToValueAtTime(0.0001,n+0.4);o.start(n);o.stop(n+0.45);});}
-function vib(){try{if(navigator.vibrate)navigator.vibrate([400,200,400])}catch(e){}}
-function stopRing(){clearInterval(ringInt);try{if(navigator.vibrate)navigator.vibrate(0)}catch(e){}}
-function startFakeCall(){
-  const name=$('fcName').value.trim()||'ماما';sv('fcName',$('fcName').value.trim());
-  const d=parseInt($('fcDelay').value)||0;
-  try{callAC=callAC||new(window.AudioContext||window.webkitAudioContext)();if(callAC.state==='suspended')callAC.resume();}catch(e){}
-  clearTimeout(callTimer);
-  toast(d?`هتجيلك مكالمة بعد ${d} ثانية`:'جارٍ الاتصال...');
-  callTimer=setTimeout(()=>showCall(name),d*1000);
-}
-function showCall(name){
-  $('callName').textContent=name;$('callAv').textContent=name.charAt(0);$('callStat').textContent='مكالمة واردة...';
-  document.querySelector('#callBtns .green').style.display='';
-  $('callScreen').classList.add('show');beep();vib();
-  clearInterval(ringInt);ringInt=setInterval(()=>{beep();vib()},2000);
-}
-function answerFakeCall(){
-  stopRing();document.querySelector('#callBtns .green').style.display='none';
-  callSec=0;$('callStat').textContent='00:00';clearInterval(callTick);
-  callTick=setInterval(()=>{callSec++;$('callStat').textContent=String(Math.floor(callSec/60)).padStart(2,'0')+':'+String(callSec%60).padStart(2,'0')},1000);
-}
-function endFakeCall(){stopRing();clearInterval(callTick);clearTimeout(callTimer);$('callScreen').classList.remove('show');}
 
-// ختمة القرآن
-function khatmaRange(i,n){return [Math.floor(i*604/n)+1,Math.floor((i+1)*604/n)];}
-function makeKhatma(){
-  const n=parseInt($('qDays').value);
-  if(!(n>=1&&n<=604)){toast('اكتب عدد أيام من 1 إلى 604');return;}
-  sv('khatma',{n:n,start:Date.now(),done:[]});renderKhatma();
-}
-function renderKhatma(){
-  const k=ls('khatma',null),box=$('qBox');
-  if(!k){box.style.display='none';return;}
-  box.style.display='block';$('qDays').value=k.n;
-  const per=(604/k.n).toFixed(1).replace('.0','');
-  $('qSum').textContent=`ختمة في ${k.n} يوم، حوالي ${per} صفحة يومياً`;
-  $('qList').innerHTML=Array.from({length:k.n},(_,i)=>{
-    const r=khatmaRange(i,k.n),dn=k.done.includes(i);
-    const d=new Date(k.start+i*864e5).toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long'});
-    return `<label class="day${dn?' done':''}"><input type="checkbox" ${dn?'checked':''} onchange="toggleKhatma(${i})"><span>اليوم ${i+1} (${esc(d)}): من صفحة ${r[0]} إلى ${r[1]} (${r[1]-r[0]+1} صفحة)</span></label>`;
-  }).join('');
-  const p=Math.round(k.done.length/k.n*100);
-  $('qBar').style.width=p+'%';
-  $('qPct').textContent=`خلصت ${k.done.length} من ${k.n} يوم (${p}%)`+(p===100?' 🎉 تقبّل الله منك':'');
-}
-function toggleKhatma(i){const k=ls('khatma',null);if(!k)return;const j=k.done.indexOf(i);if(j<0)k.done.push(i);else k.done.splice(j,1);sv('khatma',k);renderKhatma();}
-function resetKhatma(){if(confirm('إلغاء خطة الختمة الحالية؟')){localStorage.removeItem('khatma');renderKhatma();}}
-renderKhatma();
+// شاشة الترحيب والتعريف: تظهر مرة واحدة فقط على هذا الجهاز
+function showAboutIntro(){ $('welcomeScreen').classList.remove('show'); $('aboutScreen').classList.add('show'); }
+function finishIntro(){ localStorage.setItem('sanadIntroSeen','1'); $('aboutScreen').classList.remove('show'); $('welcomeScreen').classList.remove('show'); }
+if(localStorage.getItem('sanadIntroSeen')!=='1'){ $('welcomeScreen').classList.add('show'); }
 
-// كاشف الروابط
-const SC_BRANDS={paypal:'paypal.com',facebook:'facebook.com',instagram:'instagram.com',whatsapp:'whatsapp.com',google:'google.com',apple:'apple.com',microsoft:'microsoft.com',amazon:'amazon.com',netflix:'netflix.com',binance:'binance.com',tiktok:'tiktok.com',youtube:'youtube.com',vodafone:'vodafone.com.eg',etisalat:'etisalat.eg',instapay:'instapay.eg',fawry:'fawry.com'};
-function checkLink(){
-  const raw=$('scUrl').value.trim(),out=$('scOut');
-  if(!raw){toast('الصق الرابط الأول');return;}
-  let u;
-  try{u=new URL(/^[a-z][a-z0-9+.-]*:\/\//i.test(raw)?raw:'https://'+raw);}
-  catch(e){out.innerHTML='<div class="notice">الرابط غير صالح، راجع كتابته.</div>';return;}
-  const h=u.hostname.toLowerCase(),full=raw.toLowerCase();let sc=0;const r=[];
-  const add=(p,t)=>{sc+=p;r.push(t);};
-  const off=Object.values(SC_BRANDS).some(d=>h===d||h.endsWith('.'+d));
-  if(!/^https?:$/.test(u.protocol))add(40,'بروتوكول غير معتاد ('+u.protocol+')');
-  if(u.protocol==='http:')add(15,'الرابط غير مشفّر (HTTP بدون HTTPS)');
-  if(/^\d{1,3}(\.\d{1,3}){3}$/.test(h)||h.includes(':'))add(40,'بيستخدم عنوان IP بدل اسم موقع');
-  if(h.includes('xn--'))add(30,'اسم موقع بحروف مموّهة (Punycode) ممكن تقلّد موقع تاني');
-  if(raw.includes('@'))add(30,'فيه علامة @ داخل الرابط، حيلة لإخفاء الوجهة الحقيقية');
-  if(h.split('.').length>4)add(15,'عدد كبير من النطاقات الفرعية');
-  if((h.match(/-/g)||[]).length>=2)add(10,'اسم الموقع فيه شرطات كتير');
-  if(/\.(xyz|top|click|tk|ml|ga|cf|gq|work|loan|icu|buzz|rest|zip|mov|cam|monster)$/.test(h))add(20,'امتداد دومين شائع في المواقع الاحتيالية');
-  if(['bit.ly','tinyurl.com','t.co','cutt.ly','is.gd','rb.gy','shorturl.at','goo.gl','ow.ly'].includes(h))add(20,'رابط مختصر مش باين وجهته الحقيقية');
-  if(!off){
-    const kw=[...new Set(full.match(/login|verify|secure|update|account|confirm|suspend|password|wallet|bonus|claim|prize|gift|giveaway|hack|free|reward|اربح|جائزة|مجان/g)||[])];
-    if(kw.length)add(Math.min(30,kw.length*10),'كلمات متكررة في رسائل النصب: '+kw.join('، '));
-    for(const b in SC_BRANDS){if(h.includes(b)){add(40,'اسم "'+b+'" موجود في الرابط لكن الموقع مش الموقع الرسمي ('+SC_BRANDS[b]+')');break;}}
-  }
-  if(raw.length>100)add(10,'الرابط طويل بشكل مبالغ فيه');
-  const lv=sc>=50?['خطر','#dc3545','🔴','الأفضل ما تفتحش الرابط ولا تدخل أي بيانات.']:sc>=20?['مشبوه','#f59e0b','🟠','افتحه بحذر ولا تدخل أي بيانات أو أرقام.']:['لا توجد مؤشرات خطر واضحة','#0d9488','🟢','برضو راجع المصدر قبل ما تدخل بياناتك.'];
-  const good=/\.gov\.eg$/.test(h)?'<p class="muted">✅ نطاق حكومي مصري رسمي.</p>':'';
-  out.innerHTML=`<div class="result" style="color:${lv[1]}">${lv[2]} ${lv[0]} (الخطورة ${Math.min(sc,100)}/100)</div><p class="muted" dir="ltr">${esc(h)}</p>${r.length?'<ul>'+r.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'<p class="muted">ما لقيناش علامات تحذير في شكل الرابط.</p>'}${good}<p class="muted">${lv[3]}</p>`;
-}
+// خطة ختم القرآن: توزيع صفحات المصحف بالتساوي مع متابعة محلية
+function buildQuranPlan(){const days=Math.floor(Number($('quranDays').value)),pages=Math.floor(Number($('quranPages').value));if(!days||days<1||days>365||!pages||pages<1||pages>2000)return toast('أدخل عدد أيام وصفحات صحيحًا');const base=Math.floor(pages/days),extra=pages%days;let page=1,rows=[];const done=ls('sanadQuranDone',{});for(let d=1;d<=days;d++){const count=base+(d<=extra?1:0),from=page,to=page+count-1;page=to+1;rows.push(`<label class="item" style="display:flex;gap:10px;align-items:center"><input type="checkbox" style="width:auto;margin:0" ${done[d]?'checked':''} onchange="toggleQuranDay(${d},this.checked)"><span style="flex:1">اليوم ${d}: الصفحات ${from}–${to}</span><b>${count} صفحة</b></label>`);} $('quranSummary').textContent=`خطة ${days} يومًا — متوسط ${ (pages/days).toFixed(1) } صفحة يوميًا — إجمالي ${pages} صفحة.`;$('quranPlan').innerHTML=rows.join('');}
+function toggleQuranDay(day,checked){const d=ls('sanadQuranDone',{});d[day]=checked;sv('sanadQuranDone',d);}
+function resetQuranProgress(){sv('sanadQuranDone',{});buildQuranPlan();toast('تم تصفير متابعة الختم');}
 
-// الأرقام إلى كلام
-const NW_O=['','واحد','اثنان','ثلاثة','أربعة','خمسة','ستة','سبعة','ثمانية','تسعة','عشرة','أحد عشر','اثنا عشر','ثلاثة عشر','أربعة عشر','خمسة عشر','ستة عشر','سبعة عشر','ثمانية عشر','تسعة عشر'];
-const NW_T=['','','عشرون','ثلاثون','أربعون','خمسون','ستون','سبعون','ثمانون','تسعون'];
-const NW_H=['','مائة','مائتان','ثلاثمائة','أربعمائة','خمسمائة','ستمائة','سبعمائة','ثمانمائة','تسعمائة'];
-function nw3(n){
-  const p=[],h=Math.floor(n/100),r=n%100;
-  if(h)p.push(NW_H[h]);
-  if(r){if(r<20)p.push(NW_O[r]);else{const o=r%10,t=NW_T[Math.floor(r/10)];p.push(o?NW_O[o]+' و'+t:t);}}
-  return p.join(' و');
-}
-function nwScale(g,one,two,few,many){
-  if(g===1)return one;if(g===2)return two;
-  if(g>=3&&g<=10)return nw3(g)+' '+few;
-  return (g===200?'مائتا':nw3(g))+' '+many;
-}
-function numToWords(n){
-  if(n===0)return 'صفر';
-  const b=Math.floor(n/1e9),m=Math.floor(n%1e9/1e6),t=Math.floor(n%1e6/1e3),u=n%1e3,p=[];
-  if(b)p.push(nwScale(b,'مليار','ملياران','مليارات','مليار'));
-  if(m)p.push(nwScale(m,'مليون','مليونان','ملايين','مليون'));
-  if(t)p.push(nwScale(t,'ألف','ألفان','آلاف','ألف'));
-  if(u)p.push(nw3(u));
-  return p.join(' و');
-}
-function convNum(){
-  let v=$('nwIn').value.replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[,،\s]/g,'').replace('٫','.');
-  const o=$('nwOut');
-  if(!v){o.textContent='اكتب رقم لتظهر الكتابة هنا';return;}
-  if(!/^-?\d+(\.\d+)?$/.test(v)){o.textContent='اكتب أرقام فقط';return;}
-  const neg=v[0]==='-';if(neg)v=v.slice(1);
-  const parts=v.split('.'),f=parts[1]||'';let i=parts[0].replace(/^0+(?=\d)/,'');
-  if(i.length>12){o.textContent='الرقم كبير جداً (الحد الأقصى 12 رقم)';return;}
-  let s=numToWords(Number(i));
-  if($('nwCur').value==='egp'){
-    s+=' جنيه';
-    if(f){const q=Math.round(parseFloat('0.'+f)*100);if(q>0&&q<100)s+=' و'+numToWords(q)+' قرش';}
-  }else if(f){s+=' فاصلة '+f.split('').map(d=>d==='0'?'صفر':NW_O[+d]).join(' ');}
-  o.textContent=(neg?'سالب ':'')+s;
-}
+// تحويل الأرقام إلى كلمات عربية
+const ones=['','واحد','اثنان','ثلاثة','أربعة','خمسة','ستة','سبعة','ثمانية','تسعة'];
+const teens=['عشرة','أحد عشر','اثنا عشر','ثلاثة عشر','أربعة عشر','خمسة عشر','ستة عشر','سبعة عشر','ثمانية عشر','تسعة عشر'];
+const tens=['','','عشرون','ثلاثون','أربعون','خمسون','ستون','سبعون','ثمانون','تسعون'];
+const hundreds=['','مائة','مائتان','ثلاثمائة','أربعمائة','خمسمائة','ستمائة','سبعمائة','ثمانمائة','تسعمائة'];
+function underThousand(n){if(!n)return '';let h=Math.floor(n/100),r=n%100,parts=[];if(h)parts.push(hundreds[h]);if(r>=10&&r<20)parts.push(teens[r-10]);else if(r>=20){let t=Math.floor(r/10),o=r%10;if(o)parts.push(ones[o]+' و'+tens[t]);else parts.push(tens[t]);}else if(r>0)parts.push(ones[r]);return parts.join(' و');}
+function groupWords(n,scale){if(!n)return '';if(scale===0)return underThousand(n);const names={1:['ألف','ألفان','آلاف','ألف'],2:['مليون','مليونان','ملايين','مليون'],3:['مليار','ملياران','مليارات','مليار']};const a=names[scale];if(n===1)return a[0];if(n===2)return a[1];if(n>=3&&n<=10)return underThousand(n)+' '+a[2];if(n===0)return '';return underThousand(n)+' '+a[3];}
+function numberToArabicWords(value){if(value===0)return 'صفر';let n=value,groups=[],scale=0;while(n>0&&scale<=3){const part=n%1000;if(part){const w=groupWords(part,scale);groups.unshift(w);}n=Math.floor(n/1000);scale++;}return groups.join(' و');}
+function convertNumberToWords(){const raw=$('numberInput').value.trim().replace(/[٬,\s]/g,'');if(!/^\d+$/.test(raw))return toast('اكتب عددًا صحيحًا موجبًا');const n=Number(raw);if(!Number.isSafeInteger(n)||n>=1000000000000)return toast('الحد الأقصى أقل من تريليون');$('numberWordsResult').textContent=numberToArabicWords(n);}
 
-// تحضير المقابلة
-const IVQ={
-job:[
-['عرّفني بنفسك.','ركّز على دراستك وخبراتك ومهاراتك في دقيقة تقريباً بدون ما تحكي حياتك كلها.'],
-['ليه اخترت التخصص ده؟','اربط اختيارك بشغف حقيقي أو موقف حفّزك.'],
-['إيه أهم نقاط قوتك؟','اذكر نقطتين أو تلاتة مع مثال واقعي لكل واحدة.'],
-['إيه نقطة ضعفك؟','اذكر نقطة حقيقية بسيطة وقول بتعمل إيه علشان تحسّنها.'],
-['ليه تحب تشتغل عندنا؟','اعرف معلومات عن الشركة قبل المقابلة واربط أهدافها بمهاراتك.'],
-['شايف نفسك فين بعد 5 سنين؟','وضّح طموحك مع التزامك بالتطور داخل المكان.'],
-['احكيلي عن موقف واجهت فيه مشكلة وحليتها.','رتّب إجابتك: الموقف، ثم تصرفك، ثم النتيجة.'],
-['بتتعامل إزاي مع الضغط؟','وضّح إنك بتنظّم وقتك وتحدد أولوياتك وتحافظ على هدوئك.'],
-['تفضّل الشغل لوحدك ولا في فريق؟','قول إنك مرن، مع مثال على نجاحك في الحالتين.'],
-['إيه أكبر إنجاز حققته؟','اختار إنجاز واضح له نتيجة ملموسة أو أرقام.'],
-['ليه نختارك انت؟','لخّص قيمتك: مهارة، وحماس، واستعداد للتعلم.'],
-['إيه توقعاتك من الراتب؟','اعرف متوسط السوق وقول نطاق مرن بدل رقم ثابت.'],
-['لو رأيك اختلف مع رأي زميلك هتعمل إيه؟','وضّح إنك بتسمع وتناقش بالمنطق وتقبل الرأي الأفضل.'],
-['إيه آخر حاجة اتعلمتها؟','بيبيّن إنك بتتعلم باستمرار، فاختار حاجة حديثة ومفيدة.'],
-['عندك أسئلة لينا؟','اسأل عن فرص التطور أو طبيعة الفريق، وماتقولش "لا".']],
-uni:[
-['عرّفنا بنفسك.','اتكلم عن دراستك واهتماماتك وهدفك في دقيقة واحدة.'],
-['ليه اخترت الكلية أو القسم ده؟','اربطه بشغفك وخطتك للمستقبل.'],
-['إيه المواد أو المجالات اللي بتحبها أكتر وليه؟','اختار مادة وقول مثال عملي أو مشروع عملته فيها.'],
-['بتنظّم وقتك إزاي بين المذاكرة والأنشطة؟','اذكر جدول أو أدوات بتستخدمها وإزاي بتحدد أولوياتك.'],
-['احكي عن مشروع أو شغل جماعي عملته في الكلية.','ركّز على دورك أنت وعلى النتيجة.'],
-['لو واجهت مادة صعبة هتعمل إيه؟','وضّح خطواتك: فهم، أسئلة، مراجعة، وطلب مساعدة.'],
-['ليه عايز تنضم للنشاط أو التدريب ده؟','وضّح هتستفيد إيه وهتضيف إيه للفريق.'],
-['إيه خطتك بعد التخرج؟','اذكر هدف واضح مع استعداد إنك تتعلم وتتطور.']],
-school:[
-['عرّفنا بنفسك.','قول اسمك وصفك وهواياتك بثقة وابتسامة.'],
-['إيه مادتك المفضلة وليه؟','اختار مادة وقول سبب حقيقي بجملة أو اتنين.'],
-['إيه هواياتك وبتقضي وقت فراغك في إيه؟','اذكر هواية مفيدة وإزاي بتنمّيها.'],
-['بتذاكر وتنظّم وقتك إزاي؟','اذكر عادات بسيطة زي جدول يومي ومراجعة.'],
-['إيه الصفة اللي بتميزك عن زمايلك؟','اذكر صفة طيبة مع موقف بيدل عليها.'],
-['لو زميلك محتاج مساعدة في مادة هتعمل إيه؟','وضّح التعاون والاحترام من غير تكبّر.'],
-['إيه طموحك لما تكبر؟','قول حلم واضح وإزاي بتخطط توصله.'],
-['ليه عايز تترشح أو تشارك في النشاط ده؟','اربطه بخدمة زمايلك والمدرسة.']],
-grant:[
-['ليه بتتقدم للمنحة أو المبادرة دي؟','اربط أهدافك بهدفها بدل ما تقول "علشان الفايدة" بس.'],
-['إيه أبرز إنجازاتك لحد دلوقتي؟','اذكر إنجازين أو تلاتة بأدلة أو أرقام.'],
-['هتستفيد إيه وهتفيد غيرك إزاي؟','وضّح أثر واضح على مجتمعك أو زمايلك.'],
-['احكي عن موقف قدت فيه فريق أو مبادرة.','رتّب كلامك: الموقف، دورك، النتيجة.'],
-['إيه أكبر تحدي قابلك وتخطيته؟','اختار تحدي حقيقي وركّز على الحل اللي عملته.'],
-['لو اتقبلت، هتعمل إيه في أول 6 شهور؟','قدّم خطة بسيطة بخطوات واضحة.'],
-['لو ما اتقبلتش هتعمل إيه؟','وضّح إنك مستمر وبتتعلم من أي نتيجة.'],
-['إيه قيمة بتلتزم بيها في تعاملك مع الناس؟','اذكر قيمة (أمانة، التزام) مع مثال حقيقي.']],
-project:[
-['اشرحلنا فكرة مشروعك في دقيقة.','قول المشكلة والحل وفايدته من غير تفاصيل كتير.'],
-['إيه المشكلة اللي بيحلها المشروع؟','وضّح مشكلة حقيقية بمثال من الواقع.'],
-['ليه اخترت الفكرة دي؟','اربطها باحتياج الناس أو موقف شفته.'],
-['إيه التقنيات اللي استخدمتها وليه؟','اذكر الأدوات بالاسم وسبب اختيار كل واحدة.'],
-['إيه أصعب مشكلة قابلتك وحليتها إزاي؟','اختار مشكلة تقنية حقيقية وقول خطوات الحل.'],
-['إيه اللي بيميّز مشروعك عن غيره؟','ركّز على ميزتك الأساسية زي جمع الطوارئ وأدوات الحياة اليومية في مكان واحد.'],
-['إزاي بتحمي بيانات المستخدم؟','وضّح إن البيانات بتتحفظ على جهاز المستخدم نفسه.'],
-['لو معاك وقت أكتر هتضيف إيه؟','اذكر تطويرات واقعية زي حساب مستخدم أو تطبيق موبايل.'],
-['إزاي اختبرت إن المشروع شغال صح؟','اذكر إنك جربته على أجهزة مختلفة وصلحت الأخطاء.'],
-['مين اللي ممكن يستفيد منه؟','حدد فئات المستخدمين بوضوح.']]
-};
-let ivDeck=[],ivN=0;
-function ivReset(){ivDeck=[];ivN=0;$('ivNum').textContent='';$('ivQ').textContent='اضغط «سؤال جديد» لتبدأ';$('ivTip').style.display='none';}
-function nextQ(){
-  const L=IVQ[$('ivCat').value];
-  if(!ivDeck.length)ivDeck=L.map((_,i)=>i).sort(()=>Math.random()-.5);
-  const q=L[ivDeck.pop()];ivN++;
-  $('ivNum').textContent='السؤال رقم '+ivN;$('ivQ').textContent=q[0];$('ivT').textContent=q[1];
-  $('ivTip').style.display='block';$('ivTip').open=false;
-}
+// تدريب المقابلات داخل قسم السيرة الذاتية
+const interviewSets={general:['حدثني عن نفسك باختصار.','ما أبرز نقاط القوة التي ستساعدك في هذا الدور؟','احكِ عن موقف واجهت فيه مشكلة وكيف تعاملت معها.','لماذا تريد هذه الوظيفة أو الفرصة؟','كيف تتعامل مع ضغط الوقت والعمل ضمن فريق؟'],student:['عرّفنا بنفسك واهتماماتك الدراسية.','لماذا اخترت هذا التخصص أو البرنامج؟','ما مشروع أو إنجاز تفخر به؟','كيف تنظم وقتك بين الدراسة والأنشطة؟','ما المهارة التي تريد تطويرها خلال السنة القادمة؟'],tech:['اشرح مشروعًا تقنيًا عملت عليه ودورك فيه.','كيف تتعامل مع خطأ لا تعرف سببه في البرنامج؟','ما الفرق بين HTML وCSS وJavaScript؟','كيف تتأكد من أن مدخلات المستخدم آمنة؟','اشرح فكرة تقنية تعلمتها مؤخرًا لشخص مبتدئ.']};let interviewIndex=0,interviewQuestions=[];
+function startInterview(){interviewQuestions=interviewSets[$('interviewType').value]||interviewSets.general;interviewIndex=0;$('interviewFeedback').textContent='';$('interviewAnswer').value='';$('interviewQuestion').classList.remove('hidden');$('interviewAnswer').classList.remove('hidden');$('interviewAnswerLabel').classList.remove('hidden');$('interviewSubmit').classList.remove('hidden');showInterviewQuestion();}
+function showInterviewQuestion(){if(interviewIndex>=interviewQuestions.length){$('interviewQuestion').textContent='انتهت الجولة! أحسنت. يمكنك إعادة التدريب لجولة جديدة.';$('interviewSubmit').classList.add('hidden');$('interviewAnswer').classList.add('hidden');$('interviewAnswerLabel').classList.add('hidden');return;}$('interviewQuestion').textContent=`السؤال ${interviewIndex+1} من ${interviewQuestions.length}: ${interviewQuestions[interviewIndex]}`;}
+function submitInterviewAnswer(){const a=$('interviewAnswer').value.trim();if(a.length<15)return toast('اكتب إجابة أطول قليلًا حتى تحصل على ملاحظات مفيدة');const words=a.split(/\s+/).length,hasExample=/مثال|مثل|عندما|مشروع|موقف|نتيجة|تعلمت|قمت|عملت/i.test(a),hasStructure=/لأن|لذلك|ثم|بعد ذلك|أولًا|ثانيًا/i.test(a);let score=45+(words>=35?25:words>=18?15:5)+(hasExample?15:0)+(hasStructure?15:0);score=Math.min(100,score);let tips=[];if(words<25)tips.push('وسّع إجابتك قليلًا واذكر تفاصيل أكثر.');if(!hasExample)tips.push('أضف مثالًا واقعيًا يثبت كلامك.');if(!hasStructure)tips.push('رتّب الإجابة: الموقف، ما فعلته، والنتيجة.');if(!tips.length)tips.push('إجابة منظمة؛ حاول أن تجعلها مختصرة وواثقة مع الحفاظ على المثال.');$('interviewFeedback').textContent=`تقييم مبدئي: ${score}/100. ${tips.join(' ')}`;interviewIndex++;$('interviewAnswer').value='';showInterviewQuestion();}
+function resetInterview(){interviewIndex=0;interviewQuestions=[];$('interviewQuestion').classList.add('hidden');$('interviewAnswer').classList.add('hidden');$('interviewAnswerLabel').classList.add('hidden');$('interviewSubmit').classList.add('hidden');$('interviewFeedback').textContent='';$('interviewAnswer').value='';}
 
-// شاشة الترحيب
-function closeWelcome(){
-  try{localStorage.setItem('sanadWelcome','1')}catch(e){}
-  $('welcome').classList.remove('show');showPage('home');
-}
-try{if(!localStorage.getItem('sanadWelcome'))$('welcome').classList.add('show');}catch(e){}
+// مكالمة وهمية محلية بلا صورة ولا اتصال حقيقي
+let fakeCallTimeout=null,fakeCallTimer=null,fakeCallAudio=null;
+function stopFakeRingtone(){if(fakeCallAudio){try{fakeCallAudio.osc.stop();fakeCallAudio.ctx.close();}catch(e){}fakeCallAudio=null;}if(fakeCallTimer){clearInterval(fakeCallTimer);fakeCallTimer=null;}}
+function ringFakeCall(){const name=$('fakeCallerName').value.trim()||'اتصال وارد';$('fakeCallerDisplay').textContent=name;$('fakeCallOverlay').classList.add('show');$('fakeCallState').textContent='مكالمة واردة • محاكاة';try{const C=window.AudioContext||window.webkitAudioContext;if(C){const ctx=new C(),osc=ctx.createOscillator(),gain=ctx.createGain();osc.type='sine';osc.frequency.value=660;gain.gain.value=.035;osc.connect(gain);gain.connect(ctx.destination);osc.start();fakeCallAudio={ctx,osc};}}catch(e){}}
+function startFakeCall(){clearTimeout(fakeCallTimeout);stopFakeRingtone();const delay=Number($('fakeCallDelay').value)||0;$('fakeCallStatus').textContent=delay?`سيظهر الاتصال بعد ${delay} ثوانٍ...`:'جاري عرض الاتصال...';fakeCallTimeout=setTimeout(ringFakeCall,delay*1000);}
+function answerFakeCall(){stopFakeRingtone();$('fakeCallState').textContent='مكالمة وهمية نشطة';let sec=0;fakeCallTimer=setInterval(()=>{sec++;$('fakeCallState').textContent=`مكالمة وهمية • ${Math.floor(sec/60)}:${String(sec%60).padStart(2,'0')}`;},1000);}
+function endFakeCall(){clearTimeout(fakeCallTimeout);stopFakeRingtone();$('fakeCallOverlay').classList.remove('show');$('fakeCallStatus').textContent='انتهت المحاكاة.';}
 
 
 
