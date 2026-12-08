@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خطة الإنقاذ والمراجعة الشاملة - جدو كاظم</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Canvas Confetti for celebrations -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        darkBg: '#0b0f19',
+                        darkCard: '#131a2a',
+                        darkBorder: '#1e293b',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0b0f19;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #475569;
+        }
+        .book-pill {
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            user-select: none;
+        }
+        .book-pill:active {
+            transform: scale(0.94);
+        }
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+            body {
+                background: white !important;
+                color: black !important;
+            }
+            .day-card {
+                break-inside: avoid;
+                border: 1px solid #cbd5e1 !important;
+                background: white !important;
+                color: black !important;
+                box-shadow: none !important;
+                margin-bottom: 1rem;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-darkBg dark:text-slate-100 min-h-screen pb-16">
+
+    <!-- Top Hero & Progress Dashboard -->
+    <header class="relative overflow-hidden bg-gradient-to-bl from-indigo-900 via-blue-900 to-slate-900 text-white shadow-2xl border-b border-indigo-500/30">
+        <!-- Decorative background blobs -->
+        <div class="absolute -top-24 -left-24 w-72 h-72 bg-blue-500/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -right-24 w-80 h-80 bg-emerald-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-7 relative z-10">
+            <!-- Topmost Banner -->
+            <div class="text-center mb-4">
+                <div class="inline-block px-5 py-1 rounded-full bg-white/10 border border-white/15 text-xs sm:text-sm font-black tracking-wide text-amber-300">
+                    إبراهيموفيتش
+                </div>
+            </div>
+
+            <!-- Top Row: Theme & Print & Reset -->
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-6 no-print">
+                <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/15 px-4 py-1.5 rounded-full text-sm font-bold text-amber-300 shadow-sm">
+                    <span>🔥</span>
+                    <span>معسكر الإنقاذ وتقفيل الترم الأول (٢٣ يوم)</span>
+                </div>
+
+                <div class="flex items-center gap-2">
+                    <button id="themeToggle" onclick="toggleTheme()" class="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-white transition flex items-center gap-1.5 text-xs sm:text-sm font-semibold" title="تغيير المظهر">
+                        <span id="themeIcon">☀️</span>
+                        <span class="hidden sm:inline">المظهر</span>
+                    </button>
+                    <button onclick="window.print()" class="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-white transition flex items-center gap-1.5 text-xs sm:text-sm font-semibold">
+                        <span>🖨️</span>
+                        <span>طباعة الجدول</span>
+                    </button>
+                    <button onclick="openResetModal()" class="p-2.5 rounded-xl bg-rose-500/20 hover:bg-rose-500/30 border border-rose-400/30 text-rose-200 transition flex items-center gap-1.5 text-xs sm:text-sm font-semibold">
+                        <span>🔄</span>
+                        <span class="hidden sm:inline">تصفير التقدم</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Title & Badge -->
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+                <div>
+                    <div class="inline-flex items-center gap-2.5 bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-black px-4 py-1.5 rounded-2xl text-sm sm:text-base shadow-lg shadow-amber-500/20 mb-3">
+                        <span>جدو كاظم</span>
+                    </div>
+                    <h1 class="text-2xl sm:text-4xl font-black tracking-tight leading-tight text-white">
+                        خطة المذاكرة والمراجعة الشاملة
+                    </h1>
+                    <p class="text-blue-200 text-sm sm:text-base mt-1.5 font-semibold">
+                        من الثلاثاء ٨ ديسمبر إلى الأربعاء ٣٠ ديسمبر • شرح وحل درس بدرس من كل المصادر
+                    </p>
+                </div>
+
+                <!-- Stats & Progress Box -->
+                <div class="bg-slate-950/50 backdrop-blur-md border border-white/15 rounded-2xl p-4 sm:p-5 w-full lg:w-[440px] shadow-xl">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-xs sm:text-sm font-bold text-blue-200">نسبة الإنجاز الكلية</span>
+                        <span id="progressPercent" class="text-xl sm:text-2xl font-black text-emerald-400">0%</span>
+                    </div>
+                    <!-- Progress Bar -->
+                    <div class="w-full h-3.5 bg-slate-800 rounded-full overflow-hidden p-0.5 border border-white/10">
+                        <div id="progressBar" class="h-full bg-gradient-to-l from-emerald-400 via-teal-400 to-cyan-400 rounded-full transition-all duration-500" style="width: 0%"></div>
+                    </div>
+                    <div class="flex items-center justify-between mt-3 text-xs text-slate-300 font-semibold">
+                        <span>المهام المنجزة: <strong id="completedCount" class="text-white">0</strong> / <strong id="totalCount" class="text-white">0</strong></span>
+                        <span>الأيام المقفولة: <strong id="completedDaysCount" class="text-amber-300">0</strong> / <strong>23</strong></span>
+                    </div>
+                    <div id="motivationalBanner" class="mt-3 pt-2.5 border-t border-white/10 text-xs sm:text-sm font-bold text-amber-300 flex items-center gap-2">
+                        <span>🚀</span>
+                        <span id="motivationalText">يلا يا بطل! أول خطوة في طريق التقفيل تبدأ دلوقتي.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Clock & Pomodoro Bar -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 no-print">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+            <!-- Live Assiut Clock -->
+            <div class="lg:col-span-7 rounded-3xl p-5 bg-white dark:bg-darkCard border border-slate-200 dark:border-darkBorder shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                        <span class="inline-flex items-center gap-2 text-xs font-extrabold px-3 py-1 rounded-xl bg-blue-500/15 text-blue-700 dark:text-blue-300 border border-blue-500/30">
+                            <span>🕰️</span>
+                            <span>توقيت أسيوط الآن</span>
+                        </span>
+                        <span id="cairoDateLabel" class="text-xs font-bold text-slate-500 dark:text-slate-400"></span>
+                    </div>
+                    <div class="flex items-baseline justify-between gap-3 my-2">
+                        <div id="cairoClock" class="text-3xl sm:text-4xl font-black tracking-wider text-slate-900 dark:text-white tabular-nums">--:--:--</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pomodoro Focus Timer -->
+            <div class="lg:col-span-5 rounded-3xl p-5 bg-white dark:bg-darkCard border border-slate-200 dark:border-darkBorder shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-extrabold px-3 py-1 rounded-xl bg-purple-500/15 text-purple-700 dark:text-purple-300 border border-purple-500/30">
+                            <span>🍅</span>
+                            <span>مؤقت بومودورو</span>
+                        </span>
+                        <span id="pomoSessionBadge" class="text-[11px] font-bold text-slate-500 dark:text-slate-400">جلسة تركيز</span>
+                    </div>
+
+                    <div class="text-center my-2">
+                        <div id="pomoDisplay" class="text-4xl font-black tracking-wider text-slate-900 dark:text-white tabular-nums">25:00</div>
+                        <div id="pomoCompletedCount" class="text-xs font-bold text-purple-600 dark:text-purple-400 mt-1">الجلسات المكتملة اليوم: 0</div>
+                    </div>
+                </div>
+
+                <div class="space-y-2 mt-3">
+                    <div class="grid grid-cols-3 gap-1.5 text-[11px] font-bold">
+                        <button onclick="setPomoMode('focus')" id="pomoModeFocus" class="py-1 rounded-lg bg-purple-600 text-white transition">مذاكرة (25د)</button>
+                        <button onclick="setPomoMode('short')" id="pomoModeShort" class="py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 transition">راحة (5د)</button>
+                        <button onclick="setPomoMode('long')" id="pomoModeLong" class="py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 transition">راحة طويلة (15د)</button>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button onclick="togglePomodoro()" id="pomoStartBtn" class="flex-1 py-2 rounded-xl text-xs font-extrabold bg-blue-600 hover:bg-blue-700 text-white transition">
+                            بدء المؤقت
+                        </button>
+                        <button onclick="resetPomodoro()" class="px-3 py-2 rounded-xl text-xs font-extrabold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 transition">
+                            إعادة
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky Filter & Controls Bar -->
+    <div class="sticky top-0 z-30 bg-white/90 dark:bg-darkCard/90 backdrop-blur-lg border-b border-slate-200 dark:border-darkBorder shadow-sm no-print">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+                <!-- Week Filter Pills -->
+                <div class="flex items-center gap-1.5 overflow-x-auto pb-1 md:pb-0 no-scrollbar" id="weekFilters">
+                    <button onclick="setWeekFilter('all')" data-week="all" class="week-btn active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition bg-blue-600 text-white shadow-md shadow-blue-600/20">
+                        كل الأسابيع (٢٣ يوم)
+                    </button>
+                    <button onclick="setWeekFilter(1)" data-week="1" class="week-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700">
+                        الأسبوع ١ (٨/١٢ - ١١/١٢)
+                    </button>
+                    <button onclick="setWeekFilter(2)" data-week="2" class="week-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700">
+                        الأسبوع ٢ (١٢/١٢ - ١٨/١٢)
+                    </button>
+                    <button onclick="setWeekFilter(3)" data-week="3" class="week-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700">
+                        الأسبوع ٣ (١٩/١٢ - ٢٥/١٢)
+                    </button>
+                    <button onclick="setWeekFilter(4)" data-week="4" class="week-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700">
+                        الأيام الختامية (٢٦ - ٣٠/١٢)
+                    </button>
+                </div>
+
+                <!-- Subject Filter & Hide Completed -->
+                <div class="flex flex-wrap items-center gap-2">
+                    <select id="subjectFilter" onchange="setSubjectFilter(this.value)" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <option value="all">📚 كل المواد</option>
+                        <option value="programming">💻 البرمجة</option>
+                        <option value="arabic">🖋️ اللغة العربية</option>
+                        <option value="history">🏛️ التاريخ</option>
+                        <option value="english">🌍 اللغة الإنجليزية</option>
+                    </select>
+
+                    <label class="inline-flex items-center gap-2 cursor-pointer bg-slate-100 dark:bg-slate-800 px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-bold select-none">
+                        <input type="checkbox" id="hideCompletedToggle" onchange="toggleHideCompleted()" class="w-4 h-4 rounded text-emerald-500 focus:ring-emerald-500">
+                        <span>إخفاء المكتمل</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Schedule Container -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6">
+        <!-- Legend / Quick Guide -->
+        <div class="mb-6 p-4 rounded-2xl bg-blue-50/80 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-800/50 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm no-print">
+            <div class="flex items-center gap-2 font-bold text-blue-900 dark:text-blue-200">
+                <span>💡</span>
+                <span>اضغط على اسم أي كتاب أو مصدر عشان تعلم عليه (✅) ويتحفظ تلقائيًا على جهازك!</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-3 text-xs font-bold">
+                <span class="inline-flex items-center gap-1.5 text-indigo-600 dark:text-indigo-400"><span class="w-2.5 h-2.5 rounded-full bg-indigo-500"></span> برمجة</span>
+                <span class="inline-flex items-center gap-1.5 text-emerald-600 dark:text-emerald-400"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span> لغة عربية</span>
+                <span class="inline-flex items-center gap-1.5 text-amber-600 dark:text-amber-400"><span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span> تاريخ</span>
+                <span class="inline-flex items-center gap-1.5 text-rose-600 dark:text-rose-400"><span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span> إنجليزي</span>
+            </div>
+        </div>
+
+        <!-- Days Grid -->
+        <div id="scheduleContainer" class="space-y-8">
+            <!-- Rendered dynamically via JS -->
+        </div>
+    </main>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none no-print">
+        <div class="bg-slate-900 dark:bg-emerald-600 text-white px-5 py-3 rounded-2xl shadow-2xl border border-white/15 flex items-center gap-3 font-bold text-sm">
+            <span id="toastIcon">🎉</span>
+            <span id="toastMsg">برافو! قفلت اليوم بنجاح!</span>
+        </div>
+    </div>
+
+    <!-- Name Input Modal (Shown once on first visit if no name saved) -->
+    <div id="nameModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4 no-print">
+        <div class="bg-white dark:bg-darkCard border border-slate-200 dark:border-slate-700 rounded-3xl max-w-md w-full p-6 shadow-2xl transform transition-all">
+            <div class="w-12 h-12 rounded-2xl bg-blue-500/20 text-blue-500 flex items-center justify-center text-2xl mb-4">
+                ✍️
+            </div>
+            <h3 class="text-xl font-black text-slate-900 dark:text-white mb-2">أهلاً بك! اكتب اسمك</h3>
+            <p class="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-4">
+                اكتب اسمك هنا وهيتحفظ على طول عشان يظهر في رسالة البداية والرسائل التحفيزية.
+            </p>
+            <input
+                type="text"
+                id="userNameInput"
+                placeholder="اكتب اسمك هنا..."
+                onkeydown="if(event.key==='Enter') saveUserName()"
+                class="w-full px-4 py-3 rounded-xl text-sm font-bold bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 mb-5"
+            >
+            <div class="flex items-center justify-end">
+                <button onclick="saveUserName()" class="w-full py-2.5 px-5 rounded-xl font-black text-sm bg-blue-600 hover:bg-blue-700 text-white shadow-lg shadow-blue-600/30 transition">
+                    حفظ الاسم والبدء
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Reset Confirmation Modal (No browser confirm()) -->
+    <div id="resetModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm p-4 no-print">
+        <div class="bg-white dark:bg-darkCard border border-slate-200 dark:border-slate-700 rounded-3xl max-w-md w-full p-6 shadow-2xl transform transition-all">
+            <div class="w-12 h-12 rounded-2xl bg-rose-500/20 text-rose-500 flex items-center justify-center text-2xl mb-4">
+                ⚠️
+            </div>
+            <h3 class="text-xl font-black text-slate-900 dark:text-white mb-2">تصفير كل التقدم؟</h3>
+            <p class="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-6">
+                هل أنت متأكد إنك عاوز تمسح كل علامات الصح وتبدأ الجدول من الصفر؟ لا يمكن التراجع عن هذه الخطوة.
+            </p>
+            <div class="flex items-center justify-end gap-3">
+                <button onclick="closeResetModal()" class="px-4 py-2.5 rounded-xl font-bold text-sm bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">
+                    إلغاء
+                </button>
+                <button onclick="confirmReset()" class="px-5 py-2.5 rounded-xl font-bold text-sm bg-rose-600 hover:bg-rose-700 text-white shadow-lg shadow-rose-600/30 transition">
+                    نعم، ابدأ من جديد
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Complete Study Plan Data
+        const B6 = ["شرح الدرس","كتاب المدرسة","الاختبار","الفائز","المبرمج","التقييمات"];
+        const B3 = ["شرح الدرس","كتاب المدرسة","الاختبار"];
+        const BH = ["شرح الدرس","كتاب المدرسة","الامتحان","الأضواء","المصدر","التقييمات"];
+        const BA = ["شرح الدرس","الامتحان","كيان","م. صلاح","التقييمات"];
+        const BE3 = ["شرح وكلمات","المعاصر","جيم"];
+        const BEB = ["العمالقة (Sec A)","التقييمات (Sec A)","شرح وكلمات (Sec B)","المعاصر (Sec B)","جيم (Sec B)","العمالقة (Sec B)","التقييمات (Sec B)"];
+        const BP = "programming";
+
+        const scheduleData = [
+            {
+                "week": 1,
+                "weekTitle": "الأسبوع الأول: الانطلاقة القوية (من الثلاثاء ٨ ديسمبر إلى الجمعة ١١ ديسمبر)",
+                "days": [
+                    {
+                        "id": "d1", "dayName": "الثلاثاء ٨/١٢", "slot": "من ١٢ ظ (يوم مفتوح)", "slotType": "open",
+                        "tasks": [
+                            { "subject": BP, "title": "وحدة ١ - درس ١-١: تطور تكنولوجيا المعلومات والتحول الاجتماعي (شرح + حل كامل)", "note": "تقفيل الدرس بالكامل", "books": B6 },
+                            { "subject": "arabic", "title": "نحو (تأسيس): الإعراب والبناء والمرفوعات + المنصوبات والأبنية والأدوات", "note": "قراءة وشرح فقط بدون حل", "books": ["قراءة وشرح التأسيس ج١ (بدون حل)","قراءة وشرح التأسيس ج٢ (بدون حل)"] },
+                            { "subject": "history", "title": "وحدة ١ - درس ١: بناء الدولة المصرية واستمرارها", "note": "شرح + حل كامل", "books": BH }
+                        ]
+                    },
+                    {
+                        "id": "d2", "dayName": "الأربعاء ٩/١٢", "slot": "من ٧/٨ م", "slotType": "evening",
+                        "tasks": [
+                            { "subject": "arabic", "title": "إملاء ١: التاء المربوطة والمبسوطة والهاء", "note": "شرح + حل كامل", "books": BA },
+                            { "subject": "english", "title": "Unit 1 - Sec (A): Lessons 1 & 2", "note": "شرح + حل أساسي", "books": BE3 }
+                        ]
+                    },
+                    {
+                        "id": "d3", "dayName": "الخميس ١٠/١٢", "slot": "من ١٢ ظ (يوم مفتوح)", "slotType": "open",
+                        "tasks": [
+                            { "subject": BP, "title": "وحدة ١ - درس ١-٢: كيف يعمل الذكاء الاصطناعي", "note": "شرح + حل كامل من كل الكتب", "books": B6 },
+                            { "subject": "arabic", "title": "نحو ١: الأسماء الخمسة (أول حل نحو فعلي)", "note": "شرح + حل كامل", "books": BA },
+                            { "subject": "history", "title": "وحدة ١ - درس ٢: الدولة المصرية القديمة", "note": "شرح + حل كامل", "books": BH },
+                            { "subject": "english", "title": "تكملة حل Unit 1 (Sec A) + شرح وحل Unit 1 (Sec B: L 3 & 4)", "note": "تقفيل الوحدة الأولى إنجليزي بالكامل", "books": BEB }
+                        ]
+                    },
+                    {
+                        "id": "d4", "dayName": "الجمعة ١١/١٢", "slot": "يوم كامل", "slotType": "full",
+                        "tasks": [
+                            { "subject": BP, "title": "وحدة ١ - درس ١-٣: الذكاء الاصطناعي في الحياة اليومية والصناعة", "note": "شرح + حل كامل", "books": B6 },
+                            { "subject": "arabic", "title": "بلاغة ١: الأساليب الإنشائية والخبرية + نصوص ١ (وحدة ١): العلم بين القانون والضمير", "note": "شرح + حل كامل", "books": ["شرح بلاغة ١","بلاغة ١ (الامتحان)","بلاغة ١ (كيان)","بلاغة ١ (م. صلاح)","بلاغة ١ (التقييمات)","شرح نص العلم","نص العلم (الامتحان)","نص العلم (كيان)","نص العلم (م. صلاح)","نص العلم (التقييمات)"] }
+                        ]
+                    }
+                ]
+            },
+            {
+                "week": 2,
+                "weekTitle": "الأسبوع الثاني: تثبيت الإيقاع والسرعة (من السبت ١٢ ديسمبر إلى الجمعة ١٨ ديسمبر)",
+                "days": [
+                    {
+                        "id": "d5", "dayName": "السبت ١٢/١٢", "slot": "من ٧/٨ م", "slotType": "evening",
+                        "tasks": [
+                            { "subject": BP, "title": "وحدة ١ - درس ١-٤: القضايا الأخلاقية للذكاء الاصطناعي (جزء ١)", "note": "شرح + حل أساسي", "books": B3 },
+                            { "subject": "arabic", "title": "إملاء ٢: ألف الوصل وهمزة القطع", "note": "شرح + حل كامل", "books": BA }
+                        ]
+                    },
+                    {
+                        "id": "d6", "dayName": "الأحد ١٣/١٢", "slot": "من ١٢ ظ (يوم مفتوح)", "slotType": "open",
+                        "tasks": [
+                            { "subject": BP, "title": "تكملة حل درس ١-٤ (القضايا الأخلاقية للذكاء الاصطناعي)", "note": "تقفيل باقي الكتب", "books": ["الفائز","المبرمج","التقييمات"] },
+                            { "subject": "arabic", "title": "نحو ٢: الممنوع من الصرف", "note": "شرح + حل كامل", "books": BA },
+                            { "subject": "history", "title": "وحدة ١ - درس ٣: التحولات الكبرى (العصر الوسيط)", "note": "شرح + حل كامل", "books": BH }
+                        ]
+                    },
+                    {
+                        "id": "d7", "dayName": "الإثنين ١٤/١٢", "slot": "من ٧/٨ م", "slotType": "evening",
+                        "tasks": [
+                            { "subject": "arabic", "title": "بلاغة ٢: تحليل الصور الخيالية", "note": "شرح + حل كامل", "books": BA },
+                            { "subject": "english", "title": "Unit 2 - Sec (A): Lessons 1 & 2", "note": "شرح + حل أساسي", "books": BE3 }
+                        ]
+                    },
+                    {
+                        "id": "d8", "dayName": "الثلاثاء ١٥/١٢", "slot": "من ١٢ ظ (يوم مفتوح)", "slotType": "open",
+                        "tasks": [
+                            { "subject": BP, "title": "وحدة ٢ - درس ٢-١: تقنيات التشفير والمصادقة", "note": "شرح + حل كامل", "books": B6 },
+                            { "subject": "english", "title": "تكملة حل Unit 2 (Sec A) + شرح وحل Unit 2 (Sec B: L 3 & 4)", "note": "تقفيل الوحدة الثانية إنجليزي بالكامل", "books": BEB }
+                        ]
+                    },
+                    {
+                        "id": "d9", "dayName": "الأربعاء ١٦/١٢", "slot": "من ٧/٨ م", "slotType": "evening",
+                        "tasks": [
+                            { "subject": "arabic", "title": "نصوص ٢ (وحدة ١): الخلق جوهر الفضيلة", "note": "شرح + حل جزء ١", "books": ["شرح النص","الامتحان","كيان"] },
+                            { "subject": BP, "title": "وحدة ٢ - درس ٢-٢: تصميم أمن الشبكات (جزء ١)", "note": "شرح + حل أساسي", "books": B3 }
+                        ]
+                    },
+                    {
+                        "id": "d10", "dayName": "الخميس ١٧/١٢", "slot": "من ١٢ ظ (يوم مفتوح)", "slotType": "open",
+                        "tasks": [
+                            { "subject": BP, "title": "تكملة درس ٢-٢ (تصميم أمن الشبكات) + درس ٢-٣: الاستجابة للحوادث وإدارة المخاطر", "note": "تقفيل الدرسين ٢-٢ و ٢-٣ بالكامل", "books": ["تكملة ٢-٢ (الفائز)","تكملة ٢-٢ (المبرمج)","تكملة ٢-٢ (التقييمات)","شرح ٢-٣","٢-٣ (المدرسة)","٢-٣ (الاختبار)","٢-٣ (الفائز)","٢-٣ (المبرمج)","٢-٣ (التقييمات)"] },
+                            { "subject": "arabic", "title": "تكملة نصوص ٢ + نصوص ٣ (وحدة ١): العلم نور", "note": "تقفيل نصوص الوحدة الأولى", "books": ["تكملة الخلق (م. صلاح)","تكملة الخلق (التقييمات)","شرح العلم نور","الامتحان","كيان","م. صلاح","التقييمات"] },
+                            { "subject": "history", "title": "وحدة ١ - درس ٤: التحولات الكبرى (العصر الحديث) + بنك أسئلة الوحدة ١", "note": "تقفيل الوحدة الأولى تاريخ بالكامل", "books": ["شرح درس ٤","كتاب المدرسة","الامتحان","الأضواء","المصدر","التقييمات","بنك الوحدة ١ (المدرسة)","بنك الوحدة ١ (الامتحان)","بنك الوحدة ١ (الأضواء)","بنك الوحدة ١ (المصدر)","بنك الوحدة ١ (التقييمات)"] }
+                        ]
+                    },
+                    {
+                        "id": "d11", "dayName": "الجمعة ١٨/١٢", "slot": "يوم كامل", "slotType": "full",
+                        "tasks": [
+                            { "subject": BP, "title": "وحدة ٣ - درس ٣-١: البنية العامة لتطبيقات الويب", "note": "شرح + حل كامل", "books": B6 },
+                            { "subject": "arabic", "title": "إملاء ٣: الهمزة المتوسطة والمتطرفة + نحو ٣: النعت", "note": "شرح + حل كامل", "books": ["شرح إملاء ٣","إملاء ٣ (الامتحان)","إملاء ٣ (كيان)","إملاء ٣ (م. صلاح)","إملاء ٣ (التقييمات)","شرح النعت","النعت (الامتحان)","النعت (كيان)","النعت (م. صلاح)","النعت (التقييمات)"] },
+                            { "subject": "history", "title": "وحدة ٢ - درس ١: سياسات الاحتلال بمصر", "note": "بداية الوحدة الثانية تاريخ", "books": BH }
+                        ]
+                    }
+                ]
+            },
+            {
+                "week": 3,
+                "weekTitle": "الأسبوع الثالث: تقفيل الوحدات واكتساح المنهج (من السبت ١٩ ديسمبر إلى الجمعة ٢٥ ديسمبر)",
+                "days": [
+                    {
+                        "id": "d12", "dayName": "السبت ١٩/١٢", "slot": "من ٧/٨ م", "slotType": "evening",
+                        "tasks": [
+                            { "subject": "arabic", "title": "بلاغة ٣: الإيجاز والإطناب", "note": "شرح + حل كامل", "books": BA },
+                            { "subject": "english", "title": "Unit 3 - Sec (A): Lessons 1 & 2", "note": "شرح + حل أساسي", "books": BE3 }
+                        ]
+                    },
+                    {
+                        "id": "d13", "dayName": "الأحد ٢٠/١٢", "slot": "من ١٢ ظ (يوم مفتوح)", "slotType": "open",
+                        "tasks": [
+                            { "subject": BP, "title": "وحدة ٣ - درس ٣-٢: طرق الاتصال في تطبيقات الويب", "note": "شرح + حل كامل", "books": B6 },
+                            { "subject": "history", "title": "وحدة ٢ - درس ٢: صمود الشعب المصري ومقاومة الاحتلال", "note": "شرح + حل كامل", "books": BH },
+                            { "subject": "english", "title": "تكملة Unit 3 (Sec A) + شرح وحل Unit 3 (Sec B: L 3 & 4)", "note": "تقفيل الوحدة الثالثة إنجليزي بالكامل", "books": BEB }
+                        ]
+                    },
+                    {
+                        "id": "d14", "dayName": "الإثنين ٢١/١٢", "slot": "من ٧/٨ م", "slotType": "evening",
+                        "tasks": [
+                            { "subject": BP, "title": "وحدة ٣ - درس ٣-٣: أساسيات تكنولوجيا الواجهة الأمامية (جزء ١)", "note": "شرح + حل أساسي", "books": B3 },
+                            { "subject": "arabic", "title": "نصوص ١ (وحدة ٢): التقنية وصناعة الرأي العام", "note": "شرح + حل جزء ١", "books": ["شرح النص","الامتحان","كيان"] }
+                        ]
+                    },
+                    {
+                        "id": "d15", "dayName": "الثلاثاء ٢٢/١٢", "slot": "من ١٢ ظ (يوم مفتوح)", "slotType": "open",
+                        "tasks": [
+                            { "subject": BP, "title": "تكملة درس ٣-٣ (أساسيات تكنولوجيا الواجهة الأمامية)", "note": "تقفيل الوحدة ٣ بالكامل! 🏆", "books": ["تكملة ٣-٣ (الفائز)","تكملة ٣-٣ (المبرمج)","تكملة ٣-٣ (التقييمات)"] },
+                            { "subject": "arabic", "title": "تكملة نصوص ١ + إملاء ٤: الألف اللينة وإرشادات إملائية + نصوص ٢ (وحدة ٢): بين الذوق والعقل", "note": "تقفيل الإملاء بالكامل", "books": ["تكملة التقنية (م. صلاح)","تكملة التقنية (التقييمات)","شرح الألف اللينة","إملاء ٤ (الامتحان)","إملاء ٤ (كيان)","إملاء ٤ (م. صلاح)","إملاء ٤ (التقييمات)","شرح بين الذوق والعقل","الذوق والعقل (الامتحان)","الذوق والعقل (كيان)","الذوق والعقل (م. صلاح)","الذوق والعقل (التقييمات)"] },
+                            { "subject": "history", "title": "وحدة ٢ - درس ٣: ثورة ٢٣ يوليو ١٩٥٢", "note": "شرح + حل كامل", "books": BH }
+                        ]
+                    },
+                    {
+                        "id": "d16", "dayName": "الأربعاء ٢٣/١٢", "slot": "من ٧/٨ م", "slotType": "evening",
+                        "tasks": [
+                            { "subject": "arabic", "title": "تعبير كتابي (جزء ١): الفقرات (حجاجية، نقدية، معلوماتية، تحليلية، استهلالية)", "note": "شرح وتدريب", "books": ["شرح الفقرات","الامتحان","كيان","م. صلاح","التقييمات"] },
+                            { "subject": "english", "title": "Unit 4 - Sec (A): Lessons 1 & 2", "note": "شرح + حل أساسي", "books": BE3 }
+                        ]
+                    },
+                    {
+                        "id": "d17", "dayName": "الخميس ٢٤/١٢", "slot": "من ١٢ ظ (يوم مفتوح)", "slotType": "open",
+                        "tasks": [
+                            { "subject": BP, "title": "وحدة ٤ - درس ٤-١: أنواع الوسائط وخصائصها", "note": "شرح + حل كامل", "books": B6 },
+                            { "subject": "arabic", "title": "نحو ٤: البدل + نصوص ٣ (وحدة ٢): أثر الكلمة وحفظ اللسان", "note": "تقفيل نصوص الوحدة ٢", "books": ["شرح البدل","البدل (الامتحان)","البدل (كيان)","البدل (م. صلاح)","البدل (التقييمات)","شرح أثر الكلمة","أثر الكلمة (الامتحان)","أثر الكلمة (كيان)","أثر الكلمة (م. صلاح)","أثر الكلمة (التقييمات)"] },
+                            { "subject": "history", "title": "وحدة ٢ - درس ٤: الهوية الوطنية + بنك أسئلة الوحدة ٢", "note": "تقفيل الوحدة الثانية تاريخ بالكامل", "books": BH },
+                            { "subject": "english", "title": "تكملة Unit 4 (Sec A) + شرح وحل Unit 4 (Sec B: L 3 & 4)", "note": "تقفيل الوحدة الرابعة إنجليزي بالكامل", "books": BEB }
+                        ]
+                    },
+                    {
+                        "id": "d18", "dayName": "الجمعة ٢٥/١٢", "slot": "يوم كامل", "slotType": "full",
+                        "tasks": [
+                            { "subject": BP, "title": "وحدة ٤ - درس ٤-٢: تصميم المعلومات وتجربة المستخدم للمواقع", "note": "شرح + حل كامل", "books": B6 },
+                            { "subject": "arabic", "title": "تعبير كتابي (جزء ٢): إعادة صياغة، حوار، مشهد، مقال، تلخيص، لوحة + نحو ٥: العطف والثوابت النحوية", "note": "تقفيل منهج النحو والتعبير بالكامل!", "books": ["شرح التعبير ج٢","التعبير (الامتحان)","التعبير (كيان)","التعبير (م. صلاح)","التعبير (التقييمات)","شرح العطف والثوابت","العطف (الامتحان)","العطف (كيان)","العطف (م. صلاح)","العطف (التقييمات)"] },
+                            { "subject": "history", "title": "وحدة ٣ - درس ١: حركات التحرر (الفرنسي والإيطالي)", "note": "بداية الوحدة الثالثة تاريخ", "books": BH }
+                        ]
+                    }
+                ]
+            },
+            {
+                "week": 4,
+                "weekTitle": "الأيام الختامية: التقفيل النهائي والامتحانات الشاملة (من السبت ٢٦ ديسمبر إلى الأربعاء ٣٠ ديسمبر)",
+                "days": [
+                    {
+                        "id": "d19", "dayName": "السبت ٢٦/١٢", "slot": "من ٧/٨ م", "slotType": "evening",
+                        "tasks": [
+                            { "subject": BP, "title": "وحدة ٤ - درس ٤-٣: أساليب تقييم المواقع الإلكترونية (جزء ١)", "note": "شرح + حل أساسي", "books": B3 },
+                            { "subject": "arabic", "title": "نصوص ١ (وحدة ٣): حقوق الإنسان بين العالمية والخصوصية", "note": "بداية الوحدة الثالثة عربي", "books": ["شرح النص","الامتحان","كيان","م. صلاح","التقييمات"] },
+                            { "subject": "english", "title": "Unit 5 - Sec (A): Lessons 1 & 2", "note": "شرح + حل أساسي", "books": BE3 }
+                        ]
+                    },
+                    {
+                        "id": "d20", "dayName": "الأحد ٢٧/١٢", "slot": "من ١٢ ظ (يوم مفتوح)", "slotType": "open",
+                        "tasks": [
+                            { "subject": BP, "title": "تكملة درس ٤-٣ (أساليب تقييم المواقع الإلكترونية)", "note": "تقفيل الدرس ٤-٣ بالكامل", "books": ["تكملة ٤-٣ (الفائز)","تكملة ٤-٣ (المبرمج)","تكملة ٤-٣ (التقييمات)"] },
+                            { "subject": "arabic", "title": "نصوص ٢ (وحدة ٣): الحرية الفكرية + نصوص ٣ (وحدة ٣): يا أخي الإنسان", "note": "تقفيل منهج العربي بالكامل! 🏆", "books": ["شرح الحرية الفكرية","الحرية (الامتحان)","الحرية (كيان)","الحرية (م. صلاح)","الحرية (التقييمات)","شرح يا أخي الإنسان","يا أخي (الامتحان)","يا أخي (كيان)","يا أخي (م. صلاح)","يا أخي (التقييمات)"] },
+                            { "subject": "history", "title": "وحدة ٣ - درس ٢: حركات التحرر (البريطاني والإسباني)", "note": "شرح + حل كامل", "books": BH },
+                            { "subject": "english", "title": "تكملة حل Unit 5 (Sec A: L 1 & 2)", "note": "تقفيل باقي الكتب", "books": ["العمالقة","التقييمات"] }
+                        ]
+                    },
+                    {
+                        "id": "d21", "dayName": "الإثنين ٢٨/١٢", "slot": "من ٧/٨ م", "slotType": "evening",
+                        "tasks": [
+                            { "subject": BP, "title": "وحدة ٤ - درس ٤-٤: عملية التحسين التكراري للمواقع (جزء ١)", "note": "شرح + حل أساسي", "books": B3 },
+                            { "subject": "english", "title": "Unit 5 - Sec (B): Lessons 3 & 4", "note": "شرح + حل أساسي", "books": BE3 }
+                        ]
+                    },
+                    {
+                        "id": "d22", "dayName": "الثلاثاء ٢٩/١٢", "slot": "من ١٢ ظ (يوم مفتوح)", "slotType": "open",
+                        "tasks": [
+                            { "subject": BP, "title": "تكملة درس ٤-٤ (عملية التحسين التكراري للمواقع)", "note": "تقفيل الوحدة ٤ بالكامل", "books": ["تكملة ٤-٤ (الفائز)","تكملة ٤-٤ (المبرمج)","تكملة ٤-٤ (التقييمات)"] },
+                            { "subject": "arabic", "title": "حل امتحانين شاملين عربي", "note": "مراجعة نهائية", "books": ["امتحان شامل (الامتحان)","امتحان شامل (كيان)"] },
+                            { "subject": "history", "title": "وحدة ٣ - درس ٣ (مرتكزات الدور المصري) + درس ٤ (دور مصر في التحرر) + بنك أسئلة الوحدة ٣", "note": "تقفيل منهج التاريخ بالكامل! 🏆", "books": ["شرح درسي ٣ و ٤","كتاب المدرسة","الامتحان","الأضواء","المصدر","التقييمات"] },
+                            { "subject": "english", "title": "تكملة Unit 5 (Sec B) + حل امتحان شامل إنجليزي", "note": "تقفيل منهج الإنجليزي بالكامل! 🏆", "books": ["العمالقة (U5)","التقييمات (U5)","امتحان شامل (المعاصر)","امتحان شامل (العمالقة)"] }
+                        ]
+                    },
+                    {
+                        "id": "d23", "dayName": "الأربعاء ٣٠/١٢", "slot": "يوم الختام والتتويج 🏆", "slotType": "final",
+                        "tasks": [
+                            { "subject": BP, "title": "مراجعة شاملة على الوحدات ١ - ٤ + امتحان شامل برمجة", "note": "تقفيل البرمجة بالكامل! 🏆", "books": ["مراجعة الوحدات ١ - ٤","كتاب المدرسة","الاختبار","الفائز","المبرمج","التقييمات","امتحان شامل برمجة"] },
+                            { "subject": "arabic", "title": "حل امتحان شامل عربي", "note": "تقفيل العربي", "books": ["امتحان شامل (م. صلاح)","امتحان شامل (التقييمات)"] },
+                            { "subject": "history", "title": "حل امتحان شامل تاريخ", "note": "تقفيل التاريخ", "books": ["امتحان شامل (الامتحان)","امتحان شامل (الأضواء)","امتحان شامل (المصدر)","امتحان شامل (التقييمات)"] },
+                            { "subject": "english", "title": "حل امتحان شامل إنجليزي", "note": "تقفيل الإنجليزي", "books": ["امتحان شامل (جيم)","امتحان شامل (التقييمات)"] }
+                        ]
+                    }
+                ]
+            }
+        ];
+
+        // Subject Metadata
+        const subjectMeta = {
+            programming: {
+                name: "البرمجة",
+                icon: "💻",
+                badgeBg: "bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border-indigo-500/30",
+                borderLeft: "border-r-4 border-r-indigo-500"
+            },
+            arabic: {
+                name: "اللغة العربية",
+                icon: "🖋️",
+                badgeBg: "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-500/30",
+                borderLeft: "border-r-4 border-r-emerald-500"
+            },
+            history: {
+                name: "التاريخ",
+                icon: "🏛️",
+                badgeBg: "bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30",
+                borderLeft: "border-r-4 border-r-amber-500"
+            },
+            english: {
+                name: "اللغة الإنجليزية",
+                icon: "🌍",
+                badgeBg: "bg-rose-500/15 text-rose-700 dark:text-rose-300 border-rose-500/30",
+                borderLeft: "border-r-4 border-r-rose-500"
+            }
+        };
+
+        // App State
+        const STORAGE_KEY = "dr_elsayed_study_plan_dec8_v2";
+        const NAME_STORAGE_KEY = "study_plan_saved_user_name_v1";
+        let completedItems = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+        let savedUserName = localStorage.getItem(NAME_STORAGE_KEY) || "";
+        let activeWeek = "all";
+        let activeSubject = "all";
+        let hideCompleted = false;
+
+        function getDisplayName() {
+            return savedUserName.trim() || "يا بطل";
+        }
+
+        function openNameModalIfNeeded() {
+            if (!savedUserName || !savedUserName.trim()) {
+                const modal = document.getElementById("nameModal");
+                modal.classList.remove("hidden");
+                modal.classList.add("flex");
+                setTimeout(() => {
+                    const input = document.getElementById("userNameInput");
+                    if (input) input.focus();
+                }, 100);
+            }
+        }
+
+        function saveUserName() {
+            const input = document.getElementById("userNameInput");
+            const val = (input ? input.value : "").trim();
+            if (!val) {
+                if (input) input.focus();
+                return;
+            }
+            savedUserName = val;
+            try {
+                localStorage.setItem(NAME_STORAGE_KEY, savedUserName);
+            } catch (e) {
+                console.error("Name save failed:", e);
+            }
+            const modal = document.getElementById("nameModal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+            updateStats();
+            showToast(`أهلاً بك يا ${savedUserName}! 🚀`);
+        }
+
+        // Motivational Messages based on progress %
+        function getMotivationalMessage(percent) {
+            const name = getDisplayName();
+            if (percent === 0) return `يلا يا ${name}! أول خطوة في طريق التقفيل تبدأ دلوقتي 🚀`;
+            if (percent < 15) return `بداية نار يا ${name}! الاستمرارية هي سر التفوق 💪`;
+            if (percent < 35) return `عاش يا ${name}! قطعت شوط ممتاز، كمل بنفس التركيز 🔥`;
+            if (percent < 50) return `قربت توصل لنص الطريق يا ${name}! مجهودك هيفرق معاك جداً في الامتحان ⚡`;
+            if (percent < 75) return `عديت النص يا ${name}! المنهج بيتقفل قدام عينيك درس بدرس 🏆`;
+            if (percent < 95) return `اللمسات الأخيرة يا ${name}! هانت وتقفل الترم الأول بامتياز 🌟`;
+            if (percent < 100) return `فاضل تكة بسيطة جداً على القمة يا ${name}! يلا قفلها 👑`;
+            return `مبروك يا ${name}! قفلت الخطة بالكامل وجاهز للدرجة النهائية 🎉🏆`;
+        }
+
+        // Render Schedule
+        function renderSchedule() {
+            const container = document.getElementById("scheduleContainer");
+            container.innerHTML = "";
+
+            scheduleData.forEach(weekObj => {
+                if (activeWeek !== "all" && weekObj.week !== Number(activeWeek)) return;
+
+                // Filter days inside week
+                const filteredDays = weekObj.days.filter(day => {
+                    // Check if day has tasks matching subject filter
+                    const matchingTasks = day.tasks.filter(t => activeSubject === "all" || t.subject === activeSubject);
+                    if (matchingTasks.length === 0) return false;
+
+                    // Check hideCompleted filter
+                    if (hideCompleted) {
+                        const isDayDone = isDayCompleted(day);
+                        if (isDayDone) return false;
+                    }
+                    return true;
+                });
+
+                if (filteredDays.length === 0) return;
+
+                // Week Section
+                const weekSection = document.createElement("section");
+                weekSection.className = "space-y-4";
+
+                const weekHeader = document.createElement("div");
+                weekHeader.className = "flex items-center gap-3 px-2";
+                weekHeader.innerHTML = `
+                    <div class="h-8 w-1.5 rounded-full bg-gradient-to-b from-blue-500 to-emerald-400"></div>
+                    <h2 class="text-lg sm:text-xl font-black text-slate-800 dark:text-white">${weekObj.weekTitle}</h2>
+                `;
+                weekSection.appendChild(weekHeader);
+
+                const daysGrid = document.createElement("div");
+                daysGrid.className = "grid grid-cols-1 lg:grid-cols-2 gap-5";
+
+                filteredDays.forEach(day => {
+                    const dayDone = isDayCompleted(day);
+                    const dayCard = document.createElement("div");
+                    dayCard.id = `card-${day.id}`;
+                    dayCard.className = `day-card rounded-3xl p-5 border transition-all duration-300 shadow-sm ${
+                        dayDone
+                            ? "bg-emerald-50/70 dark:bg-emerald-950/20 border-emerald-400/60 dark:border-emerald-500/40"
+                            : "bg-white dark:bg-darkCard border-slate-200 dark:border-darkBorder hover:border-blue-400/50"
+                    }`;
+
+                    // Slot badge styling
+                    let slotBadgeClass = "bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300";
+                    let slotIcon = "🌙";
+                    if (day.slotType === "open") {
+                        slotBadgeClass = "bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30";
+                        slotIcon = "☀️";
+                    } else if (day.slotType === "full" || day.slotType === "final") {
+                        slotBadgeClass = "bg-purple-500/15 text-purple-700 dark:text-purple-300 border border-purple-500/30";
+                        slotIcon = "🔥";
+                    }
+
+                    // Day Header
+                    let cardHTML = `
+                        <div class="flex flex-wrap items-center justify-between gap-2 pb-3.5 mb-4 border-b border-slate-100 dark:border-slate-800">
+                            <div class="flex items-center gap-2.5">
+                                <span class="text-base sm:text-lg font-black text-slate-900 dark:text-white">${day.dayName}</span>
+                                ${dayDone ? '<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-emerald-500 text-white">✅ مقفول</span>' : ''}
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-xl text-xs font-bold ${slotBadgeClass}">
+                                    <span>${slotIcon}</span>
+                                    <span>${day.slot}</span>
+                                </span>
+                                <button onclick="toggleWholeDay('${day.id}')" class="no-print text-xs font-bold px-2.5 py-1 rounded-xl bg-slate-100 hover:bg-emerald-500 hover:text-white dark:bg-slate-800 dark:hover:bg-emerald-600 text-slate-600 dark:text-slate-300 transition" title="تحديد الكل لليوم">
+                                    ${dayDone ? 'إلغاء اليوم' : 'تقفيل اليوم'}
+                                </button>
+                            </div>
+                        </div>
+                        <div class="space-y-3.5">
+                    `;
+
+                    // Tasks inside Day
+                    day.tasks.forEach((task, tIndex) => {
+                        if (activeSubject !== "all" && task.subject !== activeSubject) return;
+
+                        const meta = subjectMeta[task.subject];
+                        cardHTML += `
+                            <div class="rounded-2xl p-3.5 bg-slate-50/90 dark:bg-slate-900/60 border border-slate-200/70 dark:border-slate-800 ${meta.borderLeft}">
+                                <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-lg text-xs font-extrabold border ${meta.badgeBg}">
+                                        <span>${meta.icon}</span>
+                                        <span>${meta.name}</span>
+                                    </span>
+                                    <span class="text-[11px] font-bold text-slate-500 dark:text-slate-400">${task.note}</span>
+                                </div>
+                                <h3 class="text-sm sm:text-[15px] font-extrabold text-slate-800 dark:text-slate-100 leading-snug mb-3">
+                                    ${task.title}
+                                </h3>
+                                <!-- Interactive Book Checkboxes -->
+                                <div class="flex flex-wrap gap-2">
+                        `;
+
+                        task.books.forEach((book, bIndex) => {
+                            const itemKey = `${day.id}_t${tIndex}_b${bIndex}`;
+                            const isChecked = !!completedItems[itemKey];
+
+                            cardHTML += `
+                                <button
+                                    onclick="toggleBook('${day.id}', ${tIndex}, ${bIndex})"
+                                    class="book-pill inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border ${
+                                        isChecked
+                                            ? "bg-emerald-500/20 border-emerald-500 text-emerald-800 dark:text-emerald-300 line-through opacity-85"
+                                            : "bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-blue-400 dark:hover:border-blue-500"
+                                    }"
+                                >
+                                    <span class="text-sm">${isChecked ? "✅" : "⬜"}</span>
+                                    <span>${book}</span>
+                                </button>
+                            `;
+                        });
+
+                        cardHTML += `
+                                </div>
+                            </div>
+                        `;
+                    });
+
+                    cardHTML += `</div>`;
+                    dayCard.innerHTML = cardHTML;
+                    daysGrid.appendChild(dayCard);
+                });
+
+                weekSection.appendChild(daysGrid);
+                container.appendChild(weekSection);
+            });
+
+            if (container.innerHTML === "") {
+                container.innerHTML = `
+                    <div class="text-center py-16 bg-white dark:bg-darkCard rounded-3xl border border-slate-200 dark:border-darkBorder">
+                        <div class="text-4xl mb-3">🎉</div>
+                        <h3 class="text-xl font-black text-slate-800 dark:text-white mb-1">لا توجد مهام متبقية في هذا القسم!</h3>
+                        <p class="text-sm text-slate-500 dark:text-slate-400">عاش يا ${getDisplayName()}، جرب تغير الفلتر أو تلغي "إخفاء المكتمل" عشان تشوف إنجازاتك.</p>
+                    </div>
+                `;
+            }
+
+            updateStats();
+        }
+
+        // Check if all books in a day are completed
+        function isDayCompleted(day) {
+            let total = 0;
+            let done = 0;
+            day.tasks.forEach((task, tIndex) => {
+                task.books.forEach((_, bIndex) => {
+                    total++;
+                    if (completedItems[`${day.id}_t${tIndex}_b${bIndex}`]) done++;
+                });
+            });
+            return total > 0 && total === done;
+        }
+
+        // Toggle single book checkbox
+        function toggleBook(dayId, tIndex, bIndex) {
+            const key = `${dayId}_t${tIndex}_b${bIndex}`;
+            const dayObj = findDayById(dayId);
+            const wasDayDone = isDayCompleted(dayObj);
+
+            if (completedItems[key]) {
+                delete completedItems[key];
+            } else {
+                completedItems[key] = true;
+            }
+
+            saveProgress();
+            renderSchedule();
+
+            const isNowDayDone = isDayCompleted(dayObj);
+            if (!wasDayDone && isNowDayDone) {
+                triggerCelebration(`عاش يا ${getDisplayName()}! قفلت يوم ${dayObj.dayName} بالكامل 🔥`);
+            }
+        }
+
+        // Toggle all books for a given day
+        function toggleWholeDay(dayId) {
+            const dayObj = findDayById(dayId);
+            if (!dayObj) return;
+            const currentlyDone = isDayCompleted(dayObj);
+
+            dayObj.tasks.forEach((task, tIndex) => {
+                task.books.forEach((_, bIndex) => {
+                    const key = `${dayId}_t${tIndex}_b${bIndex}`;
+                    if (currentlyDone) {
+                        delete completedItems[key];
+                    } else {
+                        completedItems[key] = true;
+                    }
+                });
+            });
+
+            saveProgress();
+            renderSchedule();
+
+            if (!currentlyDone) {
+                triggerCelebration(`برافو يا ${getDisplayName()}! تم تقفيل ${dayObj.dayName} بنجاح 🚀`);
+            }
+        }
+
+        function findDayById(dayId) {
+            for (const w of scheduleData) {
+                const found = w.days.find(d => d.id === dayId);
+                if (found) return found;
+            }
+            return null;
+        }
+
+        // Update Top Progress Dashboard
+        function updateStats() {
+            let totalBooks = 0;
+            let completedBooks = 0;
+            let completedDays = 0;
+
+            scheduleData.forEach(w => {
+                w.days.forEach(day => {
+                    if (isDayCompleted(day)) completedDays++;
+                    day.tasks.forEach((task, tIndex) => {
+                        task.books.forEach((_, bIndex) => {
+                            totalBooks++;
+                            if (completedItems[`${day.id}_t${tIndex}_b${bIndex}`]) {
+                                completedBooks++;
+                            }
+                        });
+                    });
+                });
+            });
+
+            const percent = totalBooks === 0 ? 0 : Math.round((completedBooks / totalBooks) * 100);
+
+            document.getElementById("progressPercent").textContent = `${percent}%`;
+            document.getElementById("progressBar").style.width = `${percent}%`;
+            document.getElementById("completedCount").textContent = completedBooks;
+            document.getElementById("totalCount").textContent = totalBooks;
+            document.getElementById("completedDaysCount").textContent = completedDays;
+            document.getElementById("motivationalText").textContent = getMotivationalMessage(percent);
+        }
+
+        // Save to LocalStorage
+        function saveProgress() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(completedItems));
+            } catch (e) {
+                console.error("Storage save failed:", e);
+            }
+        }
+
+        // Filters
+        function setWeekFilter(week) {
+            activeWeek = week;
+            document.querySelectorAll(".week-btn").forEach(btn => {
+                if (String(btn.dataset.week) === String(week)) {
+                    btn.className = "week-btn active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition bg-blue-600 text-white shadow-md shadow-blue-600/20";
+                } else {
+                    btn.className = "week-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700";
+                }
+            });
+            renderSchedule();
+        }
+
+        function setSubjectFilter(subj) {
+            activeSubject = subj;
+            renderSchedule();
+        }
+
+        function toggleHideCompleted() {
+            hideCompleted = document.getElementById("hideCompletedToggle").checked;
+            renderSchedule();
+        }
+
+        // Theme Toggle
+        function toggleTheme() {
+            const html = document.documentElement;
+            const icon = document.getElementById("themeIcon");
+            if (html.classList.contains("dark")) {
+                html.classList.remove("dark");
+                icon.textContent = "🌙";
+                localStorage.setItem("dr_elsayed_theme", "light");
+            } else {
+                html.classList.add("dark");
+                icon.textContent = "☀️";
+                localStorage.setItem("dr_elsayed_theme", "dark");
+            }
+        }
+
+        // Celebration Confetti & Toast
+        function triggerCelebration(message) {
+            showToast(message);
+            if (typeof confetti === "function") {
+                confetti({
+                    particleCount: 70,
+                    spread: 65,
+                    origin: { y: 0.7 }
+                });
+            }
+        }
+
+        let toastTimeout;
+        function showToast(msg) {
+            const toast = document.getElementById("toast");
+            document.getElementById("toastMsg").textContent = msg;
+            toast.classList.remove("translate-y-24", "opacity-0");
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add("translate-y-24", "opacity-0");
+            }, 3500);
+        }
+
+        // Reset Modal Controls
+        function openResetModal() {
+            const modal = document.getElementById("resetModal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        function closeResetModal() {
+            const modal = document.getElementById("resetModal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        function confirmReset() {
+            completedItems = {};
+            saveProgress();
+            closeResetModal();
+            renderSchedule();
+            showToast(`تم تصفير الجدول بنجاح. بداية جديدة قوية يا ${getDisplayName()}! 💪`);
+        }
+
+
+        // ================= ASSIUT CLOCK =================
+        function playChime() {
+            try {
+                const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                if (!AudioCtx) return;
+                const ctx = new AudioCtx();
+                const notes = [
+                    { freq: 392.00, delay: 0.0, dur: 0.55 },
+                    { freq: 440.00, delay: 0.55, dur: 0.55 },
+                    { freq: 523.25, delay: 1.10, dur: 0.85 },
+                    { freq: 440.00, delay: 2.05, dur: 0.50 },
+                    { freq: 392.00, delay: 2.60, dur: 0.90 }
+                ];
+                notes.forEach(n => {
+                    const osc = ctx.createOscillator();
+                    const gain = ctx.createGain();
+                    osc.type = "triangle";
+                    osc.frequency.setValueAtTime(n.freq, ctx.currentTime + n.delay);
+                    gain.gain.setValueAtTime(0.001, ctx.currentTime + n.delay);
+                    gain.gain.exponentialRampToValueAtTime(0.18, ctx.currentTime + n.delay + 0.05);
+                    gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + n.delay + n.dur);
+                    osc.connect(gain);
+                    gain.connect(ctx.destination);
+                    osc.start(ctx.currentTime + n.delay);
+                    osc.stop(ctx.currentTime + n.delay + n.dur + 0.05);
+                });
+            } catch (e) {
+                console.warn("AudioCtx unavailable:", e);
+            }
+        }
+
+        function updateCairoClock() {
+            const now = new Date();
+            const cairoTimeStr = now.toLocaleTimeString("ar-EG", {
+                timeZone: "Africa/Cairo",
+                hour: "2-digit",
+                minute: "2-digit",
+                second: "2-digit",
+                hour12: true
+            });
+            const cairoDateStr = now.toLocaleDateString("ar-EG", {
+                timeZone: "Africa/Cairo",
+                weekday: "long",
+                day: "numeric",
+                month: "long",
+                year: "numeric"
+            });
+
+            const clockEl = document.getElementById("cairoClock");
+            const dateEl = document.getElementById("cairoDateLabel");
+            if (clockEl) clockEl.textContent = cairoTimeStr;
+            if (dateEl) dateEl.textContent = cairoDateStr;
+        }
+
+        // ================= POMODORO TIMER =================
+        let pomoMode = "focus";
+        const pomoDurations = { focus: 25 * 60, short: 5 * 60, long: 15 * 60 };
+        let pomoRemaining = pomoDurations.focus;
+        let pomoInterval = null;
+        let pomoSessionsDone = 0;
+
+        function setPomoMode(mode) {
+            pomoMode = mode;
+            clearInterval(pomoInterval);
+            pomoInterval = null;
+            pomoRemaining = pomoDurations[mode];
+            document.getElementById("pomoStartBtn").textContent = "بدء المؤقت";
+            document.getElementById("pomoSessionBadge").textContent =
+                mode === "focus" ? "جلسة تركيز" : mode === "short" ? "راحة قصيرة" : "راحة طويلة";
+
+            ["focus", "short", "long"].forEach(m => {
+                const btn = document.getElementById("pomoMode" + m.charAt(0).toUpperCase() + m.slice(1));
+                if (!btn) return;
+                if (m === mode) {
+                    btn.className = "py-1 rounded-lg bg-purple-600 text-white transition";
+                } else {
+                    btn.className = "py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 transition";
+                }
+            });
+            updatePomoDisplay();
+        }
+
+        function updatePomoDisplay() {
+            const mins = Math.floor(pomoRemaining / 60);
+            const secs = pomoRemaining % 60;
+            const disp = document.getElementById("pomoDisplay");
+            if (disp) {
+                disp.textContent = `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+            }
+        }
+
+        function togglePomodoro() {
+            const btn = document.getElementById("pomoStartBtn");
+            if (pomoInterval) {
+                clearInterval(pomoInterval);
+                pomoInterval = null;
+                btn.textContent = "استئناف";
+                return;
+            }
+            btn.textContent = "إيقاف مؤقت";
+            pomoInterval = setInterval(() => {
+                if (pomoRemaining > 0) {
+                    pomoRemaining--;
+                    updatePomoDisplay();
+                } else {
+                    clearInterval(pomoInterval);
+                    pomoInterval = null;
+                    btn.textContent = "بدء المؤقت";
+                    playChime();
+                    if (pomoMode === "focus") {
+                        pomoSessionsDone++;
+                        document.getElementById("pomoCompletedCount").textContent = `الجلسات المكتملة اليوم: ${pomoSessionsDone}`;
+                        showToast(`عاش يا ${getDisplayName()}! خلصت جلسة المذاكرة — خد راحة 5 دقايق 🍅`);
+                        setPomoMode("short");
+                    } else {
+                        showToast("خلصت الراحة! يلا نرجع للمذاكرة بتركيز 💪");
+                        setPomoMode("focus");
+                    }
+                }
+            }, 1000);
+        }
+
+        function resetPomodoro() {
+            clearInterval(pomoInterval);
+            pomoInterval = null;
+            pomoRemaining = pomoDurations[pomoMode];
+            document.getElementById("pomoStartBtn").textContent = "بدء المؤقت";
+            updatePomoDisplay();
+        }
+
+        // Initialize on load
+        window.onload = function () {
+            const savedTheme = localStorage.getItem("dr_elsayed_theme");
+            if (savedTheme === "light") {
+                document.documentElement.classList.remove("dark");
+                document.getElementById("themeIcon").textContent = "🌙";
+            }
+            renderSchedule();
+            updateCairoClock();
+            updatePomoDisplay();
+            setInterval(updateCairoClock, 1000);
+            openNameModalIfNeeded();
+        };
+    </script>
+</body>
+</html>
